@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Studio by Victoria Kramarenko · школа-студия Виктории Крамаренко: маникюр, педикюр, брови, ресницы</title>
+<meta name="description" content="Студия Виктории Крамаренко: салон красоты и обучение мастеров для салонов красоты. Валовая, 2/10, ежедневно 9:00–21:00.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Школа-студия Виктории Крамаренко">
+<meta property="og:description" content="Студия Виктории Крамаренко: салон красоты и обучение мастеров для салонов красоты.">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:locale" content="ru_RU">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%278%27 fill=%27%237d1d38%27/%3E%3C/svg%3E">
+<link rel="preload" href="assets/hero.webp" as="image" media="(min-width: 701px)">
+<link rel="preload" href="assets/fonts/tenor-sans-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/onest-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="vibe.css">
+<style>
+  /* ---- шрифты: свои файлы, cyrillic + latin, swap ------------------------ */
+  @font-face { font-family: "Onest"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/onest-400-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Onest"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/onest-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: "Onest"; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/fonts/onest-500-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Onest"; font-style: normal; font-weight: 500; font-display: swap; src: url("assets/fonts/onest-500-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: "Onest"; font-style: normal; font-weight: 600; font-display: swap; src: url("assets/fonts/onest-600-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Onest"; font-style: normal; font-weight: 600; font-display: swap; src: url("assets/fonts/onest-600-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  @font-face { font-family: "Tenor Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/tenor-sans-400-cyrillic.woff2") format("woff2"); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+  @font-face { font-family: "Tenor Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/tenor-sans-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+  html, body { margin: 0; background: #f4eeee; }
+
+  /* ---- тема: шесть цветов, два шрифта ------------------------------------ */
+  .v-page {
+    --v-canvas: #f4eeee; --v-surface: #ffffff;
+    --v-ink: #4c1527; --v-ink-soft: #7b4c59;
+    --v-accent: #7d1d38; --v-accent-ink: #fff6f7;
+    --v-accent-deep: #8f2442;                           /* акцент для мелкого текста */
+    --v-font-display: "Tenor Sans", "Georgia", serif;
+    --v-font-text: "Onest", "Segoe UI", system-ui, sans-serif;
+    --v-shadow-color: 82 30 45;
+    --v-e1: 0 1px 2px rgb(var(--v-shadow-color) / .08), 0 8px 22px rgb(var(--v-shadow-color) / .10);
+    --v-e2: 0 2px 6px rgb(var(--v-shadow-color) / .10), 0 22px 54px rgb(var(--v-shadow-color) / .16);
+    --v-radius: 10px;
+    --v-track-tight: -0.01em;
+    /* мелкие кегли не ниже 13 и 15 px */
+    --v-t-xs: clamp(0.8125rem, 0.79rem + 0.15vw, 0.85rem);
+    --v-t-sm: clamp(0.9375rem, 0.9rem + 0.2vw, 1rem);
+  }
+  /* Tenor Sans существует только в 400: дисплей без искусственной жирности */
+  .nd { font-weight: 400; letter-spacing: -0.01em; }
+  .nd--xl { font-size: var(--v-t-3xl); line-height: 1.02; }
+  .nd--lg { font-size: var(--v-t-2xl); line-height: 1.08; }
+  .nd--md { font-size: var(--v-t-xl); line-height: 1.14; }
+  .nd--sm { font-size: var(--v-t-lg); line-height: 1.2; }
+  @media (max-width: 700px) { .nd--xl { font-size: var(--v-t-2xl); } .nd--lg { font-size: var(--v-t-xl); } }
+  .nowrap { white-space: nowrap; }
+  .only-touch { display: none; }
+
+  /* ---- шапка: марка, индекс, одна кнопка. Сплошная подложка с размытием --- */
+  .bar { position: fixed; inset: 0 0 auto 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: var(--v-4);
+    padding: var(--v-3) var(--v-gutter);
+    background: rgb(244 238 238 / .88); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--v-hair); }
+  .bar__mark { font-family: var(--v-font-display); font-size: var(--v-t-base); letter-spacing: .01em; text-decoration: none; display: inline-flex; align-items: center; gap: .5em; white-space: nowrap; }
+  .bar__mark i { width: .5em; height: .5em; border-radius: 50%; background: var(--v-accent); display: inline-block; flex: none; }
+  .index { display: flex; gap: var(--v-6); font-size: var(--v-t-sm); }
+  .index a { text-decoration: none; color: var(--v-ink-soft); display: inline-flex; align-items: baseline; gap: .45em; padding-block: .3em; transition: color .16s var(--v-ease-out); }
+  .index a small { font-size: var(--v-t-xs); font-variant-numeric: tabular-nums; color: var(--v-accent-deep); letter-spacing: .06em; }
+  @media (hover: hover) and (pointer: fine) { .index a:hover { color: var(--v-ink); } }
+  .bar .v-btn { padding: .75em 1.3em; }
+  @media (max-width: 860px) {
+    .index { gap: var(--v-4); font-size: var(--v-t-xs); }
+    .index a small, .index a[data-top] { display: none; }
+    .bar .v-btn { padding: .65em 1em; }
+  }
+  @media (max-width: 600px) {
+    .bar__mark span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    .bar__mark i { width: .6rem; height: .6rem; }
+    .index { gap: var(--v-3); }
+    .index a[data-long] { display: none; }
+    .only-touch { display: inline; }
+  }
+
+  /* ---- акт 3 · стерильность ---------------------------------------------------- */
+  .clean { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: var(--v-8) var(--v-9); align-items: center; }
+  .clean__fig { border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2); aspect-ratio: 16 / 10; background: var(--v-surface); }
+  .clean__fig img { width: 100%; height: 100%; object-fit: cover; }
+  .clean__copy .v-label { display: block; margin-bottom: var(--v-5); }
+  .facts { margin-top: var(--v-6); }
+  .facts li { padding: var(--v-4) 0; border-top: 1px solid var(--v-hair); display: grid; gap: var(--v-1); }
+  .facts li:last-child { border-bottom: 1px solid var(--v-hair); }
+  .facts b { font-weight: 500; }
+  .facts span { color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  @media (max-width: 860px) { .clean { grid-template-columns: 1fr; gap: var(--v-6); } .clean__fig { aspect-ratio: 16 / 11; } }
+
+  /* ---- акт 4 · мастер ------------------------------------------------------------ */
+  .master { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .8fr); gap: var(--v-8) var(--v-9); align-items: center; }
+  .master__copy .v-label { display: block; margin-bottom: var(--v-5); }
+  .lines { margin-top: var(--v-6); max-width: 46ch; }
+  .lines p { padding: var(--v-4) 0; border-top: 1px solid var(--v-hair); text-wrap: pretty; }
+  .lines p:last-child { border-bottom: 1px solid var(--v-hair); }
+  .master__fig { position: relative; border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e2); aspect-ratio: 3 / 4; background: var(--v-surface); max-width: 30rem; justify-self: end; width: 100%; }
+  .master__fig img { width: 100%; height: 100%; object-fit: cover; }
+  /* скрим только на нижней трети, под подписью; верх кадра без высветления */
+  .master__fig .v-scrim { top: auto; height: 42%; }
+  .master__fig figcaption { position: absolute; z-index: 3; left: var(--v-5); right: var(--v-5); bottom: var(--v-5); display: grid; gap: .2em; }
+  .master__fig figcaption b { font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-lg); }
+  .master__fig figcaption span { color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  .master__fig figcaption .fact { color: var(--v-ink); }
+  @media (max-width: 860px) { .master { grid-template-columns: 1fr; gap: var(--v-6); } .master__fig { justify-self: start; max-width: 24rem; } }
+
+  /* ---- акт 5 · отзывы с Яндекс.Карт (честные слоты) ------------------------------ */
+  @property --r { syntax: "<number>"; inherits: false; initial-value: 0; }
+  .reviews__head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--v-6) var(--v-8); align-items: end; margin-bottom: var(--v-7); }
+  .reviews__head .v-label { display: block; margin-bottom: var(--v-5); }
+  .reviews__rating { display: grid; grid-template-columns: auto auto; gap: var(--v-1) var(--v-4); align-items: center; font-size: var(--v-t-sm); }
+  .reviews__num { grid-row: 1 / span 2; font-family: var(--v-font-display); font-size: var(--v-t-xl); line-height: 1; color: var(--v-ink); }
+  .reviews__rating a { color: var(--v-ink); }
+  /* звёзды без картинок: пять фигур, заливка по --r (0..5) */
+  .reviews__stars { --size: 1.1rem; display: inline-block; width: calc(var(--size) * 5); height: var(--size);
+    background: linear-gradient(90deg, var(--v-accent) calc(var(--r, 0) / 5 * 100%), var(--v-hair-strong) 0);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z'/%3E%3C/svg%3E") 0 0 / var(--size) var(--size) repeat-x; }
+  .reviews__stars--sm { --size: .8rem; vertical-align: middle; }
+  .reviews__list { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: var(--v-6); align-items: start; }
+  .reviews__item { padding-top: var(--v-5); border-top: 1px solid var(--v-hair); }
+  .reviews__item--big .reviews__text { font-family: var(--v-font-display); font-size: var(--v-t-lg); line-height: 1.4; }
+  .reviews__text { text-wrap: pretty; }
+  .reviews__meta { margin-top: var(--v-4); font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  .reviews__meta b { color: var(--v-ink); font-weight: 600; }
+  @media (max-width: 860px) { .reviews__list { grid-template-columns: 1fr; } .reviews__head { grid-template-columns: 1fr; align-items: start; margin-bottom: var(--v-6); } }
+
+  /* ---- акт 6 · запись (финал) ------------------------------------------------------ */
+  .close { height: 100%; display: grid; grid-template-rows: 1fr auto; padding: 0 var(--v-gutter); }
+  .close__inner { align-self: center; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: var(--v-8); align-items: end; padding-top: var(--v-9); }
+  .close__inner p { margin-top: var(--v-5); color: var(--v-ink-soft); max-width: 38ch; text-wrap: pretty; }
+  .close__btns { margin-top: var(--v-6); display: flex; flex-wrap: wrap; gap: var(--v-3); }
+  .close__meta { display: grid; gap: var(--v-3); color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  .close__tel { font-family: var(--v-font-display); font-size: var(--v-t-xl); text-decoration: none; color: var(--v-ink); display: inline-block; padding-block: .4em; margin-bottom: var(--v-1); }
+  .close__meta b { color: var(--v-ink); font-weight: 500; }
+  .close__meta a:not(.close__tel) { color: var(--v-ink); display: inline-block; padding-block: .25em; }
+  .foot { display: flex; justify-content: space-between; gap: var(--v-4); flex-wrap: wrap; padding: var(--v-6) 0; border-top: 1px solid var(--v-hair); font-size: var(--v-t-xs); color: var(--v-ink-soft); }
+  @media (max-width: 860px) { .close__inner { grid-template-columns: 1fr; gap: var(--v-6); padding-top: var(--v-8); } .close__tel { font-size: var(--v-t-lg); } }
+
+  /* ---- увеличение фото работы: нативный dialog --------------------------------------- */
+  .zoom { border: 0; padding: 0; margin: 0; background: transparent; max-width: none; max-height: none; width: 100vw; height: 100svh; inset: 0; color: var(--v-ink); }
+  .zoom[open] { display: grid; place-items: center; }
+  .zoom::backdrop { background: rgb(76 21 39 / .66); }
+  .zoom img { max-width: min(92vw, 40rem); max-height: 88svh; width: auto; height: auto; border-radius: var(--v-radius); box-shadow: var(--v-e2); background: var(--v-surface); cursor: zoom-out; }
+  .zoom__close { position: fixed; top: max(var(--v-4), env(safe-area-inset-top)); right: var(--v-gutter); width: 2.75rem; height: 2.75rem; border-radius: 50%; background: var(--v-surface); color: var(--v-ink); box-shadow: var(--v-e1); font-size: 1.4rem; line-height: 1; display: grid; place-items: center; }
+
+  .gal__intro .gal__price { flex-wrap: wrap; }
+  .bar__mark { font-size: var(--v-t-sm); }
+  .ways { margin-top: var(--v-5); display: flex; flex-wrap: wrap; gap: var(--v-2) var(--v-5); font-size: var(--v-t-sm); }
+  .ways a { color: var(--v-ink); padding-block: .4em; }
+  .master__fig figcaption span { color: var(--v-ink); }
+  body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+  img { -webkit-user-drag: none; }
+
+  /* ноутбук 1366×650 и 1536×730: каждый блок в одну высоту экрана */
+  @media (min-width: 861px) and (max-height: 820px) {
+    #trendy, #idei, #ceny, #eshche, #studiya, #shkola, #otzyvy { min-height: 100svh; box-sizing: border-box; display: flex; align-items: center; padding-block: 4.4rem 1rem; scroll-margin-top: 0; }
+    #studiya h2, #shkola h2, #otzyvy h2 { font-size: 2.4rem; }
+    #studiya .facts { margin-top: var(--v-4); } #studiya .facts li { padding: var(--v-3) 0; }
+    #studiya .cta, #shkola .cta { margin-top: var(--v-4); }
+    #shkola .lines { margin-top: var(--v-4); } #shkola .lines p { padding: var(--v-3) 0; }
+    #shkola .master__fig { height: calc(100svh - 8rem); width: auto; aspect-ratio: 3 / 4; }
+    #otzyvy .reviews__head { margin-bottom: var(--v-5); }
+    .trends > .v-wrap { width: calc(100% - 2 * var(--v-gutter)); margin-inline: auto; }
+    .trends h2 { font-size: 2.2rem; }
+    .trends__head { margin-bottom: var(--v-4); }
+    .trends__list { max-width: calc((100svh - 17rem) * .75 * 5 + var(--v-5) * 4); margin-inline: auto; }
+    #otzyvy .reviews__item--big .reviews__text { font-size: 1.15rem; }
+  }
+
+  /* ---- тренды сезона: два ровных экрана по пять ---------------------------- */
+  .trends__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: var(--v-3) var(--v-7); margin-bottom: var(--v-6); }
+  .trends__head p { color: var(--v-ink-soft); max-width: 38ch; text-wrap: pretty; }
+  .trends__list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--v-5); }
+  .trend { display: flex; flex-direction: column; align-items: flex-start; }
+  .trend__pic { display: block; width: 100%; aspect-ratio: 3 / 4; overflow: hidden; border-radius: var(--v-radius); background: var(--v-surface); box-shadow: var(--v-e1); cursor: zoom-in; }
+  .trend__pic img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.45); transform-origin: var(--o); }
+  .trend h3 { margin-top: var(--v-3); font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-base); }
+  .trend p { color: var(--v-ink-soft); font-size: var(--v-t-sm); line-height: 1.35; margin-top: .2em; }
+  .trend__want { margin-top: auto; padding-block: .6em .3em; color: var(--v-accent-deep); font-weight: 600; font-size: var(--v-t-sm); text-underline-offset: .25em; }
+  .trends__swipe { display: none; }
+  @media (max-width: 860px) {
+    .trends__list { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: var(--v-4); margin-inline: calc(var(--v-gutter) * -1); padding: 2px var(--v-gutter) var(--v-3); scroll-padding-inline: var(--v-gutter); }
+    .trend { flex: none; width: min(68vw, 18rem); scroll-snap-align: start; }
+    .trends__swipe { display: block; margin-top: var(--v-2); color: var(--v-ink-soft); font-size: var(--v-t-sm); }
+  }
+
+  /* ---- первый экран ---------------------------------------------------------- */
+  .hero { position: relative; min-height: 100svh; box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; background: #3d0e1d; color: #fff6f7; }
+  .hero__bg img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 50%; animation: hero-in 2.2s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes hero-in { from { transform: scale(1.09); } to { transform: scale(1); } }
+  .hero__shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgb(52 8 23 / .72) 0%, rgb(52 8 23 / .38) 45%, transparent 66%), linear-gradient(0deg, rgb(52 8 23 / .85) 0%, transparent 34%); }
+  .hero__inner { position: relative; flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 5.5rem var(--v-gutter) var(--v-5); }
+  .hero__brand { font-size: var(--v-t-sm); color: #f3d9df; }
+  .hero h1 { margin-top: var(--v-4); max-width: 12.5em; font-size: clamp(2.1rem, 0.6rem + 3.6vw, 4.5rem); line-height: 1.07; color: #fff6f7; text-wrap: balance; }
+  .hero__sub { margin-top: var(--v-5); max-width: 36ch; color: #f3d9df; text-wrap: pretty; }
+  .hero__btns { margin-top: var(--v-6); display: flex; flex-wrap: wrap; align-items: center; gap: var(--v-4) var(--v-6); }
+  .hero .hero__go { background: #fff6f7 !important; color: #5c1128 !important; }
+  .hero__more { color: #fff6f7; text-underline-offset: .3em; padding-block: .5em; }
+  .hero__note { position: absolute; right: var(--v-gutter); bottom: 7.2rem; font-size: var(--v-t-xs); color: #e9c8d0; }
+  .hero__dirs { position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0 var(--v-gutter); border-top: 1px solid rgb(255 246 247 / .32); }
+  .hero__dirs a { display: grid; gap: .15em; padding: var(--v-4) 0 var(--v-5); text-decoration: none; color: #fff6f7; }
+  .hero__dirs a + a { padding-left: var(--v-5); border-left: 1px solid rgb(255 246 247 / .22); }
+  .hero__dirs b { font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-lg); }
+  .hero__dirs span { font-size: var(--v-t-sm); color: #e9c8d0; }
+  @media (hover: hover) and (pointer: fine) { .hero__dirs a:hover b { text-decoration: underline; text-underline-offset: .3em; } }
+  @media (max-width: 700px) {
+    .hero__bg img { object-position: 50% 0; }
+    .hero__shade { background: linear-gradient(0deg, rgb(52 8 23 / .92) 0%, rgb(52 8 23 / .62) 45%, transparent 68%); }
+    .hero__inner { justify-content: flex-end; }
+    .hero h1 { font-size: 2.05rem; }
+    .hero__sub { margin-top: var(--v-3); font-size: var(--v-t-sm); }
+    .hero__btns { margin-top: var(--v-4); }
+    .hero__dirs { grid-template-columns: 1fr 1fr; }
+    .hero__dirs a { padding: var(--v-3) 0; }
+    .hero__dirs a + a { padding-left: 0; border-left: 0; }
+    .hero__dirs a:nth-child(even) { padding-left: var(--v-4); border-left: 1px solid rgb(255 246 247 / .22); }
+    .hero__dirs a:nth-child(n+3) { border-top: 1px solid rgb(255 246 247 / .22); }
+    .hero__note { right: auto; left: var(--v-gutter); top: 4.4rem; bottom: auto; }
+  }
+  @media (prefers-reduced-motion: reduce) { .hero__bg img { animation: none; } }
+
+  /* ---- четыре направления ----------------------------------------------------- */
+  .dirs__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: var(--v-3) var(--v-7); margin-bottom: var(--v-6); }
+  .dirs__head p { color: var(--v-ink-soft); max-width: 46ch; font-size: var(--v-t-sm); text-wrap: pretty; }
+  .dirs__list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--v-6); align-items: stretch; }
+  .dir { display: flex; flex-direction: column; scroll-margin-top: 5rem; }
+  .dir__pic { display: block; border-radius: var(--v-radius); overflow: hidden; box-shadow: var(--v-e1); cursor: zoom-in; background: var(--v-surface); }
+  .dir__pic img { display: block; width: 100%; height: 17rem; object-fit: cover; }
+  .dir h3 { margin: var(--v-4) 0 var(--v-3); font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-xl); line-height: 1.1; }
+  .dir__rows { margin-bottom: var(--v-4); }
+  .dir__rows li { display: flex; justify-content: space-between; align-items: baseline; gap: var(--v-3); padding: .45em 0; border-top: 1px solid var(--v-hair); font-size: var(--v-t-sm); line-height: 1.3; }
+  .dir__rows b { font-weight: 600; color: var(--v-accent-deep); white-space: nowrap; }
+  .dir .v-btn { margin-top: auto; align-self: stretch; justify-content: center; text-align: center; }
+  @media (max-width: 1100px) { .dirs__list { grid-template-columns: 1fr 1fr; gap: var(--v-8) var(--v-6); } }
+  @media (max-width: 640px) { .dirs__list { grid-template-columns: 1fr; } .dir__pic img { height: 13rem; } }
+
+  /* ноутбук: первый экран и направления целиком в один экран */
+  @media (min-width: 861px) and (max-height: 820px) {
+    .hero { height: 100svh; }
+    .hero__inner { padding-top: 4.6rem; padding-bottom: var(--v-3); }
+    .hero h1 { font-size: clamp(2.4rem, 7.6svh, 3.8rem); }
+    .hero__note { bottom: 6.4rem; }
+    .hero__dirs a { padding: var(--v-3) 0 var(--v-4); }
+  }
+  @media (min-width: 1101px) and (max-height: 820px) {
+    .dirs > .v-wrap { width: calc(100% - 2 * var(--v-gutter)); margin-inline: auto; }
+    .dirs h2 { font-size: 2rem; }
+    .dirs__head { margin-bottom: var(--v-4); }
+    .dir__pic img { height: calc(100svh - 30.5rem); min-height: 7rem; }
+    .dir h3 { margin: var(--v-3) 0 var(--v-2); font-size: 1.5rem; }
+    .dir__rows { margin-bottom: var(--v-3); }
+    .dir__rows li { padding: .34em 0; font-size: .875rem; }
+  }
+
+  .hero__rate { font-size: var(--v-t-sm); color: #f3d9df; }
+  .dir__fig { margin: 0; }
+  .dir__fig figcaption { margin-top: .35em; font-size: var(--v-t-xs); color: var(--v-ink-soft); }
+  /* второй экран услуг: высокое фото слева, список справа */
+  .dirs--more .dirs__list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .dirs--more .dir { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: var(--v-4); align-content: start; }
+  .dirs--more .dir__fig { grid-column: 1; grid-row: 1 / span 3; display: flex; flex-direction: column; min-height: 0; }
+  .dirs--more .dir__pic img { height: 24rem; }
+  .dirs--more .dir h3 { grid-column: 2; margin-top: 0; font-size: var(--v-t-lg); }
+  .dirs--more .dir__rows { grid-column: 2; }
+  .dirs--more .dir__rows li { flex-direction: column; align-items: flex-start; gap: .1em; }
+  .dirs--more .dir .v-btn { grid-column: 2; align-self: end; margin-top: 0; }
+  @media (max-width: 1100px) { .dirs--more .dirs__list { grid-template-columns: 1fr; } .dirs--more .dir { max-width: 40rem; } }
+  @media (max-width: 640px) { .dirs--more .dir { display: flex; } .dirs--more .dir__pic img { height: 22rem; } .dirs--more .dir h3 { margin-top: var(--v-4); font-size: var(--v-t-xl); } .dirs--more .dir__rows li { flex-direction: row; justify-content: space-between; align-items: baseline; gap: var(--v-3); } .dirs--more .dir .v-btn { margin-top: 0; align-self: stretch; } }
+  @media (min-width: 1101px) and (max-height: 820px) {
+    .dirs--more .dir__pic img { height: calc(100svh - 14.5rem); }
+    .dirs--more .dir__rows li { padding: .45em 0; }
+  }
+
+  /* название – главный герой первого экрана */
+  .hero h1 { max-width: none; }
+  .hero h1 span { display: block; }
+  .hero .hero__school { font-size: .52em; line-height: 1.2; color: #f3d9df; margin-bottom: .35em; }
+  .hero .hero__name { font-size: 1.12em; line-height: 1.05; max-width: 9.6em; }
+  @media (max-width: 700px) { .hero .hero__school { font-size: .74em; } .hero .hero__name { font-size: 1.12em; } }
+  @media (max-width: 380px) { .bar__mark span { position: absolute; } }
+
+  /* узкий ноутбук и планшет: длинное название в шапке прячем, остаётся точка */
+  @media (max-width: 1080px) { .bar__mark span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .bar__mark i { width: .6rem; height: .6rem; } }
+  .hero .hero__sub { margin-top: 1.4rem; }
+  @media (max-width: 700px) { .hero .hero__sub { margin-top: .9rem; } }
+  #studiya .clean__fig { aspect-ratio: 4 / 3; }
+  .clean__find { margin-top: var(--v-3); color: var(--v-ink-soft); }
+  /* первый экран: только название и девиз */
+  .hero__inner { padding-bottom: var(--v-8); }
+  .hero .hero__motto { margin-top: 1.8rem; padding-top: 1.4rem; max-width: 20em; border-top: 1px solid rgb(255 246 247 / .4); font-family: var(--v-font-display); font-size: clamp(1.25rem, 0.8rem + 1.4vw, 2rem); line-height: 1.3; color: #fff6f7; text-wrap: balance; }
+  .hero__shade { background: linear-gradient(90deg, rgb(52 8 23 / .72) 0%, rgb(52 8 23 / .38) 45%, transparent 66%); }
+  @media (max-width: 700px) { .hero__shade { background: linear-gradient(0deg, rgb(52 8 23 / .92) 0%, rgb(52 8 23 / .6) 42%, transparent 66%); } .hero__inner { padding-bottom: 3.5rem; } }
+  /* первый экран: лозунг в золотой оправе по центру вверху, школа-студия слева */
+  .hero .hero__inner { justify-content: flex-start; align-items: stretch; text-align: left; padding: clamp(6.2rem, 16svh, 9.5rem) var(--v-gutter) var(--v-6); }
+  .hero .hero__slogan { margin: 0; max-width: none; display: flex; justify-content: center; }
+  .hero__slogan .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .hero__slogan svg { display: block; height: auto; overflow: visible; font-family: var(--v-font-display); font-size: 100px; filter: drop-shadow(0 10px 14px rgb(25 0 8 / .7)) drop-shadow(0 0 20px rgb(255 195 80 / .42)); }
+  .hero__slogan use { stroke-linejoin: round; paint-order: stroke fill; }
+  .slogan-wide { width: min(78vw, 1250px); }
+  .slogan-tall { display: none !important; }
+  .hero .hero__inner h1 { margin: clamp(2rem, 10svh, 5.5rem) 0 0; max-width: none; font-size: clamp(2.3rem, 7svh, 3.6rem); line-height: 1.07; color: #fff6f7; text-shadow: 0 2px 16px rgb(30 0 10 / .8); }
+  .hero .hero__shade { background: linear-gradient(90deg, rgb(52 8 23 / .6) 0%, rgb(52 8 23 / .3) 45%, transparent 66%), linear-gradient(180deg, rgb(52 8 23 / .45) 0%, transparent 45%); }
+  @media (max-width: 700px) {
+    .hero .hero__inner { justify-content: flex-end; padding-bottom: 3.5rem; }
+    .hero .hero__shade { background: linear-gradient(0deg, rgb(52 8 23 / .92) 0%, rgb(52 8 23 / .6) 46%, transparent 70%); }
+    .slogan-wide { display: none !important; }
+    .slogan-tall { display: block !important; width: min(82vw, 19rem); }
+    .hero .hero__inner h1 { margin-top: 1.8rem; font-size: 2.05rem; }
+  }
+  /* ---- наши работы: приглушённая пыльная роза, золотой заголовок, две ленты ---- */
+  .works { min-height: 100svh; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 1rem; padding: 4.6rem 0 1rem; overflow: hidden;
+    background: radial-gradient(60% 55% at 50% 0%, rgb(158 40 56 / .55), transparent 72%), radial-gradient(50% 60% at 100% 100%, rgb(134 28 46 / .6), transparent 72%), radial-gradient(40% 50% at 0% 70%, rgb(104 20 34 / .55), transparent 72%), linear-gradient(165deg, #5c1421 0%, #3b0811 50%, #521019 100%); }
+  .works__title { margin: 0; display: flex; justify-content: center; }
+  .works__title .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .works__title svg { display: block; width: min(86vw, 27rem); height: auto; overflow: visible; font-family: var(--v-font-display); font-size: 100px; filter: drop-shadow(0 8px 12px rgb(40 8 18 / .45)); }
+  .works__title use { stroke-linejoin: round; }
+  .belt { overflow-x: auto; scrollbar-width: none; }
+  .belt::-webkit-scrollbar { display: none; }
+  .belt__track { display: flex; gap: .9rem; width: max-content; padding: .45rem 0; }
+  .belt li { flex: none; }
+  .belt a { display: block; height: calc((100svh - 14.5rem) / 2); min-height: 11rem; aspect-ratio: 3 / 4; border-radius: 14px; overflow: hidden; cursor: zoom-in; border: 2px solid rgb(255 236 214 / .75); box-shadow: 0 12px 26px rgb(35 6 16 / .42); transition: transform .45s var(--v-ease-out), box-shadow .45s var(--v-ease-out), border-color .45s; }
+  .belt img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--v-ease-out); }
+  @media (hover: hover) and (pointer: fine) {
+    .belt a:hover { transform: translateY(-5px); border-color: #f0cd7a; box-shadow: 0 20px 38px rgb(35 6 16 / .55), 0 0 24px rgb(255 207 120 / .55); }
+    .belt a:hover img { transform: scale(1.1); }
+  }
+  .belt a:focus-visible { outline: 3px solid #ffe3a3; outline-offset: -5px; }
+  @media (max-width: 700px) { .belt a { height: min(33svh, 17rem); } .belt__track { gap: .7rem; } }
+  /* экран ногтей, бровей и ресниц без шапки; пояснение про мастера внизу */
+  .dirs__sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .dirs__note { margin: 1.1rem 0 0; text-align: center; font-size: var(--v-t-sm); color: var(--v-ink-soft); }
+  /* ---- услуги: крупное фото, «Записаться», цены по нажатию -------------------- */
+  .serv .serv__wrap { width: calc(100% - 2 * var(--v-gutter)); max-width: 82rem; margin-inline: auto; }
+  .serv__title { margin: 0 0 var(--v-5); text-align: center; }
+  .serv__list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--v-6); }
+  .serv--3 .serv__list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .serv__item { display: flex; flex-direction: column; align-items: center; text-align: center; scroll-margin-top: 5rem; }
+  .serv__media { position: relative; width: 100%; height: 26rem; border-radius: 16px; overflow: hidden; background: var(--v-surface); box-shadow: var(--v-e2); }
+  .serv__media .dir__pic { display: block; width: 100%; height: 100%; cursor: zoom-in; }
+  .serv__media img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--v-ease-out); }
+  .serv__cap { position: absolute; left: .7rem; bottom: .6rem; font-size: var(--v-t-xs); color: #fff6f7; text-shadow: 0 1px 6px rgb(30 0 10 / .9); pointer-events: none; }
+  .serv__panel { position: absolute; inset: 0; box-sizing: border-box; overflow: auto; display: flex; flex-direction: column; padding: 1rem 1.1rem; text-align: left; background: rgb(255 249 247 / .97); color: var(--v-ink); opacity: 0; visibility: hidden; transform: translateY(12px); transition: opacity .35s var(--v-ease-out), transform .35s var(--v-ease-out), visibility .35s; }
+  .serv__panel ul { margin: auto 0 0; }
+  .serv__panel li { display: flex; justify-content: space-between; align-items: baseline; gap: var(--v-3); padding: .5em 0; border-bottom: 1px solid var(--v-hair); font-size: var(--v-t-sm); line-height: 1.3; }
+  .serv__panel li:last-child { border-bottom: 0; }
+  .serv__panel b { font-weight: 600; color: var(--v-accent-deep); white-space: nowrap; }
+  .serv__panel p { margin: .7rem 0 0; font-size: var(--v-t-xs); color: var(--v-ink-soft); }
+  .serv__panel ul + p { margin-bottom: auto; }
+  .serv__panel ul:last-child { margin-bottom: auto; }
+  .serv__item.is-open .serv__panel { opacity: 1; visibility: visible; transform: none; }
+  .serv__item h3 { margin: var(--v-4) 0 var(--v-3); font-family: var(--v-font-display); font-weight: 400; font-size: var(--v-t-xl); line-height: 1.1; }
+  .serv__item .v-btn { min-width: 12rem; justify-content: center; }
+  .serv__toggle { margin-top: .3rem; border: 0; background: none; cursor: pointer; padding: .5em 1em; font: 600 var(--v-t-sm) var(--v-font-text); color: var(--v-accent-deep); text-decoration: underline; text-underline-offset: .3em; }
+  @media (hover: hover) and (pointer: fine) { .serv__media:hover img { transform: scale(1.06); } }
+  @media (max-width: 1000px) { .serv__list, .serv--3 .serv__list { grid-template-columns: 1fr 1fr; gap: var(--v-8) var(--v-5); } }
+  @media (max-width: 640px) { .serv__list, .serv--3 .serv__list { grid-template-columns: 1fr; } .serv__media { height: 23rem; } }
+  @media (min-width: 1001px) and (max-height: 820px) {
+    .serv__title { font-size: 2rem !important; margin-bottom: .9rem; }
+    .serv__media { height: calc(100svh - 18.5rem); }
+    .serv__item h3 { margin: .7rem 0 .55rem; font-size: 1.5rem; }
+    .serv__panel { padding: .7rem 1rem; }
+    .serv__panel li { padding: .38em 0; font-size: .875rem; }
+  }
+  /* ---- услуги в цветах «Наших работ»: пыльная роза и золотые заголовки -------- */
+  .serv { background: radial-gradient(60% 55% at 50% 0%, rgb(158 40 56 / .55), transparent 72%), radial-gradient(50% 60% at 100% 100%, rgb(134 28 46 / .6), transparent 72%), radial-gradient(40% 50% at 0% 70%, rgb(104 20 34 / .55), transparent 72%), linear-gradient(165deg, #5c1421 0%, #3b0811 50%, #521019 100%); }
+  .serv .serv__title { margin: 0 0 1rem; }
+  .serv__title--long svg { width: min(92vw, 46.2rem); }
+  .serv__title--long .serv__svg--tall { display: none; }
+  .serv__item h3 { color: #fff6f4; text-shadow: 0 2px 8px rgb(40 8 18 / .45); }
+  .v-page .serv .serv__item a.v-btn { background: #fff6f4; color: #6a1b32; box-shadow: 0 10px 22px rgb(35 6 16 / .35); }
+  .v-page .serv .serv__item a.v-btn:hover { background: #ffe9c2; color: #5a1429; }
+  .v-page .serv .serv__item .serv__toggle { color: #fff3d8; text-shadow: 0 1px 6px rgb(40 8 18 / .6); }
+  .serv__toggle:focus-visible, .serv__item .v-btn:focus-visible { outline: 3px solid #ffe3a3; outline-offset: 3px; }
+  .serv__media { border: 2px solid rgb(255 236 214 / .75); box-sizing: border-box; box-shadow: 0 12px 26px rgb(35 6 16 / .42); }
+  @media (max-width: 860px) { .v-page section.serv { padding-top: 5.5rem; scroll-margin-top: 0; } }
+  @media (max-width: 640px) { .serv__title--long svg { width: min(86vw, 27rem); } .serv__title--long .serv__svg--wide { display: none; } .serv__title--long .serv__svg--tall { display: block; } }
+  @media (min-width: 1001px) and (max-height: 820px) {
+    .serv .serv__title { margin: 0 0 .6rem; }
+    .serv__media { height: calc(100svh - 21.5rem); }
+    .serv__item h3 { margin: .6rem 0 .5rem; }
+  }
+  /* ---- школа мастеров: крупное фото урока и короткий разговор рядом ----------- */
+  .study__grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: var(--v-8); align-items: center; }
+  .study__fig { position: relative; margin: 0; height: 28rem; border-radius: 16px; overflow: hidden; border: 2px solid rgb(255 236 214 / .75); box-shadow: 0 16px 34px rgb(35 6 16 / .45); }
+  .study__fig img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .study__fig figcaption { position: absolute; left: .8rem; bottom: .6rem; font-size: var(--v-t-xs); color: #fff6f7; text-shadow: 0 1px 6px rgb(30 0 10 / .9); }
+  .v-page .study__copy p, .v-page .study__copy li { color: #fff6f4; text-shadow: 0 2px 8px rgb(40 8 18 / .45); }
+  .study__lead { margin: 0; font-family: var(--v-font-display); font-size: 2rem; line-height: 1.22; text-wrap: balance; }
+  .study__ask { margin: 1.5rem 0 .4rem; font-weight: 600; color: #ffe9c2; }
+  .v-page .study__copy p.study__ask { color: #ffe9c2; margin: 1.5rem 0 .3rem; }
+  .v-page .study .study__copy ul.study__list { margin: 0 0 1.5rem; padding: 0; list-style: none; }
+  .study__title-room, .study .serv__title svg { width: min(82vw, 27rem); }
+  .study__list li { padding: .65em 0; border-bottom: 1px solid rgb(255 236 214 / .35); }
+  .v-page .study .study__copy a.v-btn { background: #fff6f4; color: #6a1b32; box-shadow: 0 10px 22px rgb(35 6 16 / .35); }
+  .v-page .study .study__copy a.v-btn:hover { background: #ffe9c2; color: #5a1429; }
+  .study a.v-btn:focus-visible { outline: 3px solid #ffe3a3; outline-offset: 3px; }
+  .study__call { display: flex; flex-wrap: wrap; align-items: center; gap: .9rem 1.4rem; }
+  .v-page .study .study__call a.study__tel { color: #fff6f4; font-size: 1.15rem; font-weight: 600; white-space: nowrap; text-decoration: none; text-shadow: 0 2px 8px rgb(40 8 18 / .45); }
+  .v-page .study__copy p.study__more { margin: .8rem 0 0; font-size: var(--v-t-base, 1.0625rem); line-height: 1.5; }
+  @media (min-width: 861px) and (max-height: 820px) { .study__fig { height: calc(100svh - 14rem); } .study__lead { font-size: 1.55rem; } .v-page .study__copy p.study__more { margin-top: .6rem; } .v-page .study__copy p.study__ask { margin-top: 1rem; } .study__list li { padding: .42em 0; } .v-page .study .study__copy ul.study__list { margin-bottom: 1rem; } }
+  @media (max-width: 860px) { .study__grid { grid-template-columns: 1fr; gap: var(--v-5); } .study__fig { height: auto; aspect-ratio: 4 / 3; } .study__lead { font-size: 1.5rem; } }
+  /* ---- отзывы: две спокойные ленты карточек на пыльной розе ------------------- */
+  .v-page section.revs#otzyvy { display: flex; flex-direction: column; justify-content: center; align-items: stretch; gap: .5rem; padding: 4.6rem 0 .8rem; }
+  .v-page .revs p.revs__sub { margin: -.3rem 0 .2rem; text-align: center; font-family: var(--v-font-display); font-size: 1.5rem; color: #fff3d8; text-shadow: 0 2px 8px rgb(40 8 18 / .55); }
+  .belt--rev .belt__track { align-items: stretch; gap: 1rem; }
+  .v-page .belt--rev li.rev { box-sizing: border-box; width: 25rem; min-height: 13rem; display: flex; flex-direction: column; justify-content: space-between; gap: .7rem; padding: 1.1rem 1.25rem .9rem; border-radius: 14px; background: #fff6f4; border: 2px solid rgb(255 236 214 / .8); box-shadow: 0 12px 26px rgb(35 6 16 / .4); }
+  .v-page .rev p.rev__text { margin: 0; max-width: none; font-size: .9375rem; line-height: 1.42; color: #4a1626; }
+  .v-page .rev p.rev__meta { margin: 0; display: flex; align-items: baseline; gap: .6rem; font-size: .8125rem; color: #86505e; }
+  .rev__meta b { color: #6a1b32; font-size: .9375rem; }
+  .rev__stars { margin-left: auto; color: #c08a14; letter-spacing: .08em; }
+  @media (min-width: 861px) and (max-height: 820px) { .v-page section.revs#otzyvy { justify-content: center; gap: .45rem; padding: 4.8rem 0 .4rem; } .v-page .revs p.revs__sub { margin: -.7rem 0 0; font-size: 1.3rem; line-height: 1.3; } .v-page .belt--rev li.rev { width: 28rem; min-height: 11rem; gap: .4rem; padding: .75rem 1.1rem .6rem; } .v-page .rev p.rev__text { font-size: .875rem; line-height: 1.38; } .v-page .belt--rev .belt__track { padding: .35rem 0; } }
+  @media (max-width: 700px) { .v-page .belt--rev li.rev { width: 17.5rem; min-height: 0; } .v-page .rev p.rev__text { font-size: .875rem; } }
+  /* ---- тренды в общем стиле: золотые заголовки на пыльной розе ---------------- */
+  .v-page .trends.serv .trends__head { display: block; text-align: center; margin-bottom: 1rem; }
+  .v-page .trends.serv .trends__head h2 { margin: 0 0 .2rem; }
+  .v-page .trends.serv .trends__head p { max-width: none; margin: 0; font-size: 1.0625rem; color: #fff3d8; text-shadow: 0 2px 8px rgb(40 8 18 / .55); }
+  .trends.serv .serv__title--long .serv__svg--wide { width: min(92vw, 37.6rem); }
+  .v-page .trends.serv .trend h3 { color: #fff6f4; text-shadow: 0 2px 8px rgb(40 8 18 / .5); }
+  .v-page .trends.serv .trend p { color: #f7e3e4; text-shadow: 0 1px 6px rgb(40 8 18 / .6); }
+  .v-page .trends.serv .trend a.trend__want { color: #ffe9c2; text-shadow: 0 1px 6px rgb(40 8 18 / .6); }
+  .trends.serv .trend__want:focus-visible, .trends.serv .trend__pic:focus-visible { outline: 3px solid #ffe3a3; outline-offset: 3px; }
+  .trends.serv .trend__pic { border: 2px solid rgb(255 236 214 / .75); box-sizing: border-box; box-shadow: 0 12px 26px rgb(35 6 16 / .42); }
+  .v-page .trends.serv p.trends__swipe { color: #ffe9c2; }
+  @media (min-width: 861px) and (max-height: 820px) {
+    .v-page section.trends.serv { padding-block: 4.8rem .6rem; }
+    .v-page .trends.serv .trends__head { margin-bottom: .7rem; }
+    .v-page .trends.serv .trends__list { max-width: calc((100svh - 21rem) * .75 * 5 + var(--v-5) * 4); }
+  }
+  /* ---- канва: цвет шёлка первого экрана ведёт через весь сайт ----------------- */
+  .v-page header.bar { background: rgb(58 8 17 / .97); border-bottom: 1px solid #c79a45; box-shadow: 0 6px 18px rgb(30 3 9 / .35); }
+  .v-page header.bar .bar__mark { color: #fff3e6; }
+  .v-page header.bar .bar__mark i { background: #e4bd68; }
+  .v-page header.bar nav.index a { color: #f3dcd6; }
+  .v-page header.bar nav.index a:hover { color: #ffe3a3; }
+  .v-page header.bar a.v-btn { background: #fff6f4; color: #5c1421; box-shadow: none; }
+  .v-page header.bar a.v-btn:hover { background: #ffe9c2; }
+  .v-page header.bar a:focus-visible { outline: 3px solid #ffe3a3; outline-offset: 3px; }
+  /* тонкая рамка на каждом экране: золото на бордо, бордо на светлом */
+  .v-page section#raboty, .v-page section.serv, .v-page section#otzyvy { outline: 1px solid rgb(222 180 96 / .75); outline-offset: -12px; }
+  @media (max-width: 640px) { .v-page section#raboty, .v-page section.serv, .v-page section#otzyvy, .v-page section#studiya, .v-page section#zapis { outline-offset: -7px; } }
+  /* ---- как нас найти ----------------------------------------------------------- */
+  .v-page .visit p.study__lead { font-size: 2.6rem; }
+  .v-page .visit p.study__more { font-size: 1.125rem; }
+  .v-page .study.visit .study__copy ul.visit__list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.2rem; margin: 1.3rem 0 1.5rem; }
+  .v-page .study.visit .study__copy a.visit__book { color: #fff6f4; font-weight: 600; padding: .85em 1.5em; border: 1px solid #e4bd68; border-radius: 999px; text-decoration: none; }
+  .v-page .study.visit .study__copy a.visit__book:hover { background: rgb(228 189 104 / .18); }
+  .study.visit .study__call a:focus-visible { outline: 3px solid #ffe3a3; outline-offset: 3px; }
+  @media (max-width: 640px) { .v-page .visit p.study__lead { font-size: 2rem; } .v-page .study.visit .study__copy ul.visit__list { grid-template-columns: 1fr; } }
+  /* ---- часы работы на первом экране -------------------------------------------- */
+  .v-page .hero p.hero__hours { align-self: flex-start; margin: 1.4rem 0 0; padding-top: .9rem; border-top: 1px solid #e4bd68; font-family: var(--v-font-display); font-size: 1.45rem; line-height: 1.3; color: #ffe9c2; text-shadow: 0 2px 12px rgb(30 0 10 / .85); }
+  @media (max-width: 700px) { .v-page .hero p.hero__hours { margin-top: 1rem; padding-top: .7rem; font-size: 1.15rem; } }
+  /* ---- как нас найти: спокойный связный текст ---------------------------------- */
+  .v-page .visit p.study__lead { font-size: 2.5rem; line-height: 1.18; text-wrap: balance; }
+  .v-page .visit p.study__more { margin-top: 1.1rem; max-width: 30ch; font-size: 1.2rem; line-height: 1.55; text-wrap: pretty; }
+  .visit .study__call { margin-top: 2rem; }
+  @media (max-width: 640px) { .v-page .visit p.study__lead { font-size: 1.9rem; } .v-page .visit p.study__more { font-size: 1.0625rem; } .visit .study__call { margin-top: 1.5rem; } }
+  /* ---- последний экран: запись ------------------------------------------------- */
+  .v-page section.final { min-height: 100svh; box-sizing: border-box; display: flex; flex-direction: column; padding: 5rem var(--v-gutter) 1.4rem; text-align: center; outline: 1px solid rgb(222 180 96 / .75); outline-offset: -12px; }
+  .final__body { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .final .serv__title svg { width: min(82vw, 27rem); }
+  .v-page .final p { margin: 0; max-width: none; color: #fff6f4; text-shadow: 0 2px 8px rgb(30 3 9 / .6); }
+  .v-page .final p.final__lead { font-family: var(--v-font-display); font-size: 1.6rem; line-height: 1.3; text-wrap: balance; }
+  .v-page .final a.final__tel { margin-top: .9rem; font-family: var(--v-font-display); font-size: clamp(2rem, 4.2vw, 3.2rem); line-height: 1.1; color: #ffe9c2; text-decoration: none; white-space: nowrap; }
+  .final__btns { margin-top: 1.2rem; display: flex; flex-wrap: wrap; justify-content: center; gap: .9rem; }
+  .v-page .final .final__btns a { padding: .95em 1.7em; border-radius: 999px; border: 1px solid #e4bd68; font-weight: 600; text-decoration: none; }
+  .v-page .final .final__btns a.final__main { background: #fff6f4; border-color: #fff6f4; color: #5c1421; box-shadow: 0 10px 22px rgb(30 3 9 / .4); }
+  .v-page .final .final__btns a.final__main:hover { background: #ffe9c2; border-color: #ffe9c2; }
+  .v-page .final .final__btns a.final__ghost { color: #fff6f4; }
+  .v-page .final .final__btns a.final__ghost:hover { background: rgb(228 189 104 / .18); }
+  .v-page .final p.final__ways { margin-top: 1rem; display: flex; gap: 1.6rem; }
+  .v-page .final .final__ways a, .v-page .final .final__addr a { color: #ffe9c2; text-underline-offset: .3em; }
+  .v-page .final p.final__cosy { margin-top: 1.4rem; padding-top: 1.1rem; border-top: 1px solid rgb(228 189 104 / .6); max-width: 40rem; font-size: 1.0625rem; line-height: 1.5; text-wrap: balance; }
+  .v-page .final p.final__addr { margin-top: .6rem; font-size: .9375rem; }
+  .final__foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1.5rem; padding-top: 1rem; font-size: var(--v-t-xs); color: #e9c8cc; }
+  .final a:focus-visible { outline: 3px solid #ffe3a3; outline-offset: 3px; }
+  @media (max-width: 640px) { .v-page section.final { outline-offset: -7px; } .v-page .final p.final__lead { font-size: 1.3rem; } .final__foot { justify-content: center; } }
+</style>
+</head>
+<body>
+<div class="v-page">
+  <span data-v-progress></span>
+
+  <header class="bar">
+    <a class="bar__mark" href="#top"><i aria-hidden="true"></i><span lang="en">Studio by Victoria Kramarenko</span></a>
+    <nav class="index" aria-label="Разделы">
+      <a href="#raboty">Работы</a>
+      <a href="#ceny">Услуги</a>
+      <a href="#shkola" data-long>Школа</a>
+      <a href="#otzyvy">Отзывы</a>
+      <a href="#trendy" data-top>Тренды</a>
+      <a href="#studiya" data-long>Как найти</a>
+    </nav>
+    <a class="v-btn" href="https://wa.me/79372550011?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F." target="_blank" rel="noopener">Записаться</a>
+  </header>
+
+  <main>
+
+    <!-- 1 · ПЕРВЫЙ ЭКРАН: бордовый шёлк, четыре направления внизу -->
+    <section class="hero" data-v-act="flow" id="top" aria-label="Школа-студия Виктории Крамаренко">
+      <picture class="hero__bg">
+        <source media="(max-width: 700px)" srcset="assets/hero-m.webp">
+        <img src="assets/hero.webp" alt="" width="1920" height="1080" fetchpriority="high">
+      </picture>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <p class="hero__slogan"><span class="sr">Красота в каждой детали</span><svg class="slogan-wide" viewBox="0 0 1400 150" aria-hidden="true" focusable="false"><defs><linearGradient id="zoloto" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1400" y2="280" spreadMethod="repeat"><stop offset="0" stop-color="#8a5708"/><stop offset=".14" stop-color="#c8921f"/><stop offset=".24" stop-color="#efc552"/><stop offset=".36" stop-color="#9a6609"/><stop offset=".5" stop-color="#d9a62f"/><stop offset=".57" stop-color="#fbe08a"/><stop offset=".64" stop-color="#c38c18"/><stop offset=".78" stop-color="#855306"/><stop offset=".9" stop-color="#dcab36"/><stop offset="1" stop-color="#8a5708"/><animateTransform class="shine" attributeName="gradientTransform" type="translate" from="0 0" to="1400 280" dur="7s" repeatCount="indefinite"/></linearGradient><text id="zoloto-t" text-anchor="middle"><tspan x="700" y="108">Красота в каждой детали</tspan></text></defs><use href="#zoloto-t" y="6" fill="#6f4a42" stroke="#6f4a42" stroke-width="8.5"/><use href="#zoloto-t" y="2" fill="#e9dcd6" stroke="#e9dcd6" stroke-width="8"/><use href="#zoloto-t" fill="#ffffff" stroke="#ffffff" stroke-width="7"/><use href="#zoloto-t" fill="url(#zoloto)" stroke="url(#zoloto)" stroke-width="1.6"/></svg><svg class="slogan-tall" viewBox="0 0 580 390" aria-hidden="true" focusable="false"><defs><linearGradient id="zoloto-m" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="580" y2="116" spreadMethod="repeat"><stop offset="0" stop-color="#8a5708"/><stop offset=".14" stop-color="#c8921f"/><stop offset=".24" stop-color="#efc552"/><stop offset=".36" stop-color="#9a6609"/><stop offset=".5" stop-color="#d9a62f"/><stop offset=".57" stop-color="#fbe08a"/><stop offset=".64" stop-color="#c38c18"/><stop offset=".78" stop-color="#855306"/><stop offset=".9" stop-color="#dcab36"/><stop offset="1" stop-color="#8a5708"/><animateTransform class="shine" attributeName="gradientTransform" type="translate" from="0 0" to="580 116" dur="7s" repeatCount="indefinite"/></linearGradient><text id="zoloto-m-t" text-anchor="middle"><tspan x="290" y="108">Красота</tspan><tspan x="290" y="230">в каждой</tspan><tspan x="290" y="352">детали</tspan></text></defs><use href="#zoloto-m-t" y="6" fill="#6f4a42" stroke="#6f4a42" stroke-width="8.5"/><use href="#zoloto-m-t" y="2" fill="#e9dcd6" stroke="#e9dcd6" stroke-width="8"/><use href="#zoloto-m-t" fill="#ffffff" stroke="#ffffff" stroke-width="7"/><use href="#zoloto-m-t" fill="url(#zoloto-m)" stroke="url(#zoloto-m)" stroke-width="1.6"/></svg></p>
+        <h1 class="v-display nd"><span class="hero__school">Школа-студия</span> <span class="hero__name">Виктории Крамаренко</span></h1>
+        <p class="hero__hours">Работаем ежедневно с 9:00 до 21:00</p>
+      </div>
+    </section>
+
+    <!-- 2 · наши работы: две ленты фотографий студии навстречу друг другу -->
+    <section class="works" data-v-act="flow" id="raboty" aria-label="Наши работы">
+      <h2 class="works__title"><span class="sr">Наши работы</span><svg viewBox="0 0 760 150" aria-hidden="true" focusable="false"><defs><linearGradient id="zoloto-r" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="760" y2="150" spreadMethod="repeat"><stop offset="0" stop-color="#8a5708"/><stop offset=".14" stop-color="#c8921f"/><stop offset=".24" stop-color="#efc552"/><stop offset=".36" stop-color="#9a6609"/><stop offset=".5" stop-color="#d9a62f"/><stop offset=".57" stop-color="#fbe08a"/><stop offset=".64" stop-color="#c38c18"/><stop offset=".78" stop-color="#855306"/><stop offset=".9" stop-color="#dcab36"/><stop offset="1" stop-color="#8a5708"/><animateTransform class="shine" attributeName="gradientTransform" type="translate" from="0 0" to="760 150" dur="7s" repeatCount="indefinite"/></linearGradient><text id="zoloto-r-t" text-anchor="middle"><tspan x="380" y="108">Наши работы</tspan></text></defs><use href="#zoloto-r-t" y="6" fill="#5a2a37" stroke="#5a2a37" stroke-width="8.5"/><use href="#zoloto-r-t" y="2" fill="#e9dcd6" stroke="#e9dcd6" stroke-width="8"/><use href="#zoloto-r-t" fill="#ffffff" stroke="#ffffff" stroke-width="7"/><use href="#zoloto-r-t" fill="url(#zoloto-r)" stroke="url(#zoloto-r)" stroke-width="1.6"/></svg></h2>
+        <div class="belt" data-dir="1"><ul class="belt__track">
+          <li><a href="assets/gal/01.webp" data-big><img src="assets/gal/01.webp" alt="Френч и эвкалипт" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/02.webp" data-big><img src="assets/gal/02.webp" alt="Нежный дизайн и розовый свитер" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/03.webp" data-big><img src="assets/gal/03.webp" alt="Длинные гладкие волосы" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/04.webp" data-big><img src="assets/gal/04.webp" alt="Растяжка слива и оранжевый" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/05.webp" data-big><img src="assets/gal/05.webp" alt="Розовые ногти и жемчуг" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/06.webp" data-big><img src="assets/gal/06.webp" alt="Тёмный педикюр" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/07.webp" data-big><img src="assets/gal/07.webp" alt="Пудровый маникюр и белые розы" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/08.webp" data-big><img src="assets/gal/08.webp" alt="Фуксия с блеском" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/09.webp" data-big><img src="assets/gal/09.webp" alt="Перламутровый маникюр" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/work2.webp" data-big><img src="assets/work2.webp" alt="Глубокий бордо" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/11.webp" data-big><img src="assets/gal/11.webp" alt="Френч и гвоздика" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/10.webp" data-big><img src="assets/gal/10.webp" alt="Волнистые волосы" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/12.webp" data-big><img src="assets/gal/12.webp" alt="Вишнёвый маникюр" width="600" height="800" loading="lazy"></a></li>
+        </ul></div>
+        <div class="belt" data-dir="-1"><ul class="belt__track">
+          <li><a href="assets/gal/13.webp" data-big><img src="assets/gal/13.webp" alt="Розовые блёстки" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/14.webp" data-big><img src="assets/gal/14.webp" alt="Серебристое покрытие и белый цветок" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/15.webp" data-big><img src="assets/gal/15.webp" alt="Загар и босоножки" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/16.webp" data-big><img src="assets/gal/16.webp" alt="Яркий оранжевый" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/26.webp" data-big><img src="assets/gal/26.webp" alt="Загорелые ноги и педикюр" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/17.webp" data-big><img src="assets/gal/17.webp" alt="Золотистое мерцание" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/18.webp" data-big><img src="assets/gal/18.webp" alt="Тёмные блестящие волосы" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/work4.webp" data-big><img src="assets/work4.webp" alt="Розовый с блёстками" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/20.webp" data-big><img src="assets/gal/20.webp" alt="Молочный мрамор" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/21.webp" data-big><img src="assets/gal/21.webp" alt="Розовый маникюр и ромашка" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/22.webp" data-big><img src="assets/gal/22.webp" alt="Блонд" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/23.webp" data-big><img src="assets/gal/23.webp" alt="Зебровый дизайн" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/gal/24.webp" data-big><img src="assets/gal/24.webp" alt="Жемчужный маникюр и хризантема" width="600" height="800" loading="lazy"></a></li>
+          <li><a href="assets/work5.webp" data-big><img src="assets/work5.webp" alt="Молочный с графикой" width="600" height="800" loading="lazy"></a></li>
+        </ul></div>
+    </section>
+
+    <!-- 2 · четыре направления с ценами из карточки -->
+    <section class="v-section v-section--tight serv serv--4" data-v-act="flow"  id="ceny" aria-label="Услуги и цены">
+      <div class="serv__wrap">
+        <h2 class="works__title serv__title"><span class="sr">Услуги и цены</span><svg class="serv__svg" viewBox="0 0 760 150" aria-hidden="true" focusable="false"><defs><linearGradient id="zoloto-u" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="760" y2="150" spreadMethod="repeat"><stop offset="0" stop-color="#8a5708"/><stop offset=".14" stop-color="#c8921f"/><stop offset=".24" stop-color="#efc552"/><stop offset=".36" stop-color="#9a6609"/><stop offset=".5" stop-color="#d9a62f"/><stop offset=".57" stop-color="#fbe08a"/><stop offset=".64" stop-color="#c38c18"/><stop offset=".78" stop-color="#855306"/><stop offset=".9" stop-color="#dcab36"/><stop offset="1" stop-color="#8a5708"/><animateTransform class="shine" attributeName="gradientTransform" type="translate" from="0 0" to="760 150" dur="7s" repeatCount="indefinite"/></linearGradient><text id="zoloto-u-t" text-anchor="middle"><tspan x="380" y="108">Услуги и цены</tspan></text></defs><use href="#zoloto-u-t" y="6" fill="#5a2a37" stroke="#5a2a37" stroke-width="8.5"/><use href="#zoloto-u-t" y="2" fill="#e9dcd6" stroke="#e9dcd6" stroke-width="8"/><use href="#zoloto-u-t" fill="#ffffff" stroke="#ffffff" stroke-width="7"/><use href="#zoloto-u-t" fill="url(#zoloto-u)" stroke="url(#zoloto-u)" stroke-width="1.6"/></svg></h2>
+        <ul class="serv__list" data-v-in data-v-stagger="70">
+          <li class="serv__item" id="dir-manikyur">
+            <div class="serv__media">
+              <a class="dir__pic" href="assets/work1.webp" data-zoom><img src="assets/work1.webp" alt="Работа студии: маникюр с растяжкой и гвоздика в руке" style="object-position: 50% 55%" width="900" height="900" loading="lazy"></a>
+              <div class="serv__panel" id="dir-manikyur-ceny">
+                <ul>
+              <li><span>Без покрытия</span><b class="v-nums">от 850&nbsp;₽</b></li>
+              <li><span>С однотонным гель-лаком</span><b class="v-nums">от 1300&nbsp;₽</b></li>
+              <li><span>Дизайн ногтей</span><b class="v-nums">50–800&nbsp;₽</b></li>
+              <li><span>Укрепление ногтей</span><b class="v-nums">200–300&nbsp;₽</b></li>
+              <li><span>Снятие гель-лака</span><b class="v-nums">от 200&nbsp;₽</b></li>
+              <li><span>IBX-восстановление, 1-й визит</span><b class="v-nums">500&nbsp;₽</b></li>
+                </ul>
+                <p>Цена зависит от квалификации мастера, точную назовут при записи.</p>
+              </div>
+            </div>
+            <h3>Маникюр</h3>
+            <a class="v-btn" href="https://wa.me/79372550011?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BC%D0%B0%D0%BD%D0%B8%D0%BA%D1%8E%D1%80.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F." target="_blank" rel="noopener" aria-label="Записаться: Маникюр">Записаться</a>
+            <button class="serv__toggle" type="button" aria-expanded="false" aria-controls="dir-manikyur-ceny">Цены</button>
+          </li>
+          <li class="serv__item" id="dir-pedikyur">
+            <div class="serv__media">
+              <a class="dir__pic" href="assets/dir-pedikyur.webp" data-zoom><img src="assets/dir-pedikyur.webp" alt="Работа студии: педикюр с тёмным глянцевым покрытием" style="object-position: 40% 45%" width="900" height="900" loading="lazy"></a>
+              <div class="serv__panel" id="dir-pedikyur-ceny">
+                <ul>
+              <li><span>Без покрытия</span><b class="v-nums">1600&nbsp;₽</b></li>
+              <li><span>Только пальчики с гель-лаком</span><b class="v-nums">1600&nbsp;₽</b></li>
+              <li><span>С гель-лаком</span><b class="v-nums">1900&nbsp;₽</b></li>
+              <li><span>Смарт без покрытия</span><b class="v-nums">1900&nbsp;₽</b></li>
+              <li><span>Смарт с гель-лаком</span><b class="v-nums">2200&nbsp;₽</b></li>
+              <li><span>Дуэт: руки и ноги разом</span><b class="v-nums">2500&nbsp;₽</b></li>
+                </ul>
+              </div>
+            </div>
+            <h3>Педикюр</h3>
+            <a class="v-btn" href="https://wa.me/79372550011?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BF%D0%B5%D0%B4%D0%B8%D0%BA%D1%8E%D1%80.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F." target="_blank" rel="noopener" aria-label="Записаться: Педикюр">Записаться</a>
+            <button class="serv__toggle" type="button" aria-expanded="false" aria-controls="dir-pedikyur-ceny">Цены</button>
+          </li>
+          <li class="serv__item" id="dir-brovi">
+            <div class="serv__media">
+              <a class="dir__pic" href="assets/dir-brovi.webp" data-zoom><img src="assets/dir-brovi.webp" alt="Работа студии: уложенная и окрашенная бровь" style="object-position: 50% 25%" width="900" height="900" loading="lazy"></a>
+              <div class="serv__panel" id="dir-brovi-ceny">
+                <ul>
+              <li><span>Прореживание</span><b class="v-nums">200&nbsp;₽</b></li>
+              <li><span>Осветление</span><b class="v-nums">400&nbsp;₽</b></li>
+              <li><span>Коррекция пинцетом или воском</span><b class="v-nums">500&nbsp;₽</b></li>
+              <li><span>Окрашивание хной или краской</span><b class="v-nums">500&nbsp;₽</b></li>
+              <li><span>Окрашивание и коррекция</span><b class="v-nums">850&nbsp;₽</b></li>
+              <li><span>Комплекс с долговременной укладкой</span><b class="v-nums">1500&nbsp;₽</b></li>
+                </ul>
+              </div>
+            </div>
+            <h3>Брови</h3>
+            <a class="v-btn" href="https://wa.me/79372550011?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%B1%D1%80%D0%BE%D0%B2%D0%B8.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F." target="_blank" rel="noopener" aria-label="Записаться: Брови">Записаться</a>
+            <button class="serv__toggle" type="button" aria-expanded="false" aria-controls="dir-brovi-ceny">Цены</button>
+          </li>
+          <li class="serv__item" id="dir-resnicy">
+            <div class="serv__media">
+              <a class="dir__pic" href="assets/dir-resnicy.webp" data-zoom><img src="assets/dir-resnicy.webp" alt="Работа студии: ресницы после ламинирования" style="object-position: 50% 70%" width="900" height="900" loading="lazy"></a>
+              <div class="serv__panel" id="dir-resnicy-ceny">
+                <ul>
+              <li><span>Окрашивание</span><b class="v-nums">300&nbsp;₽</b></li>
+              <li><span>Ламинирование без окрашивания</span><b class="v-nums">1300&nbsp;₽</b></li>
+              <li><span>Комплекс: ламинирование, окрашивание, ботокс</span><b class="v-nums">1800&nbsp;₽</b></li>
+              <li><span>Наращивание</span><b>уточнить</b></li>
+                </ul>
+              </div>
+            </div>
+            <h3>Ресницы</h3>
+            <a class="v-btn" href="https://wa.me/79372550011?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%80%D0%B5%D1%81%D0%BD%D0%B8%D1%86%D1%8B.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F." target="_blank" rel="noopener" aria-label="Записаться: Ресницы">Записаться</a>
+            <button class="serv__toggle" type="button" aria-expanded="false" aria-controls="dir-resnicy-ceny">Цены</button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 2а · ещё услуги из раздела «Особенности» карточки -->
+    <section class="v-section v-section--tight serv serv--3" data-v-act="flow"  id="eshche" aria-label="Волосы, загар и макияж">
+      <div class="serv__wrap">
+        <h2 class="works__title serv__title serv__title--long"><span class="sr">Волосы, загар и макияж</span><svg class="serv__svg serv__svg--wide" viewBox="0 0 1300 150" aria-hidden="true" focusable="false"><defs><linearGradient id="zoloto-v" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1300" y2="150" spreadMethod="repeat"><stop offset="0" stop-color="#8a5708"/><stop offset=".14" stop-color="#c8921f"/><stop offset=".24" stop-color="#efc552"/><stop offset=".36" stop-color="#9a6609"/><stop offset=".5" stop-color="#d9a62f"/><stop offset=".57" stop-color="#fbe08a"/><stop offset=".64" stop-color="#c38c18"/><stop offset=".78" stop-color="#855306"/><stop offset=".9" stop-color="#dcab36"/><stop offset="1" stop-color="#8a5708"/><animateTransform class="shine" attributeName="gradientTransform" type="translate" from="0 0" to="1300 150" dur="7s" repeatCount="indefinite"/></linearGradient><text id="zoloto-v-t" text-anchor="middle"><tspan x="650" y="108">Волосы, загар и макияж</tspan></text></defs><use href="#zoloto-v-t" y="6" fill="#5a2a37" stroke="#5a2a37" stroke-width="8.5"/><use href="#zoloto-v-t" y="2" fill="#e9dcd6" stroke="#e9dcd6" stroke-width="8"/><use href="#zoloto-v-t" fill="#ffffff" stroke="#ffffff" stroke-width="7"/><use href="#zoloto-v-t" fill="url(#zoloto-v)" stroke="url(#zoloto-v)" stroke-width="1.6"/></svg><svg class="serv__svg serv__svg--tall" viewBox="0 0 760 262" aria-hidden="true" focusable="false"><defs><linearGradient id="zoloto-vm" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="760" y2="262" spreadMethod="repeat"><stop offset="0" stop-color="#8a5708"/><stop offset=".14" stop-color="#c8921f"/><stop offset=".24" stop-color="#efc552"/><stop offset=".36" stop-color="#9a6609"/><stop offset=".5" stop-color="#d9a62f"/><stop offset=".57" stop-color="#fbe08a"/><stop offset=".64" stop-color="#c38c18"/><stop offset=".78" stop-color="#855306"/><stop offset=".9" stop-color="#dcab36"/><stop offset="1" stop-color="#8a5708"/><animateTransform class="shine" attributeName="gradientTransform" type="translate" from="0 0" to="760 262" dur="7s" repeatCount="indefinite"/></linearGradient><text id="zoloto-vm-t" text-anchor="middle"><tspan x="380" y="108">Волосы, загар</tspan><tspan x="380" y="220">и макияж</tspan></text></defs><use href="#zoloto-vm-t" y="6" fill="#5a2a37" stroke="#5a2a37" stroke-width="8.5"/><use href="#zoloto-vm-t" y="2" fill="#e9dcd6" stroke="#e9dcd6" stroke-width="8"/><use href="#zoloto-vm-t" fill="#ffffff" stroke="#ffffff" stroke-width="7"/><use href="#zoloto-vm-t" fill="url(#zoloto-vm)" stroke="url(#zoloto-vm)" stroke-width="1.6"/></svg></h2>
+        <ul class="serv__list" data-v-in data-v-stagger="70">
+          <li class="serv__item" id="dir-volosy">
+            <div class="serv__media">
+              <a class="dir__pic" href="assets/dir-volosy.webp" data-zoom><img src="assets/dir-volosy.webp" alt="Работа студии: длинные гладкие волосы с переходом цвета" style="object-position: 50% 50%" width="720" height="960" loading="lazy"></a>
+              <div class="serv__panel" id="dir-volosy-ceny">
+                <ul>
+              <li><span>Женская стрижка</span><b class="v-nums">1000–2500 ₽</b></li>
+              <li><span>Мужская стрижка</span><b class="v-nums">1500–2500 ₽</b></li>
+              <li><span>Окрашивание и тонирование</span><b class="v-nums">уточнить</b></li>
+              <li><span>Укладка и локоны</span><b class="v-nums">уточнить</b></li>
+              <li><span>Уход и биоламинирование</span><b class="v-nums">уточнить</b></li>
+              <li><span>Детская стрижка</span><b class="v-nums">уточнить</b></li>
+                </ul>
+              </div>
+            </div>
+            <h3>Волосы</h3>
+            <a class="v-btn" href="https://wa.me/79372550011?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%B2%D0%BE%D0%BB%D0%BE%D1%81.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%20%D0%B8%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F." target="_blank" rel="noopener" aria-label="Записаться: Волосы">Записаться</a>
+            <button class="serv__toggle" type="button" aria-expanded="false" aria-controls="dir-volosy-ceny">Цены</button>
+          </li>
+          <li class="serv__item" id="dir-zagar">
+            <div class="serv__media">
+              <a class="dir__pic" href="assets/dir-zagar.webp" data-zoom><img src="assets/dir-zagar.webp" alt="Фото студии: загорелые ноги в босоножках на фоне светлого кресла" style="object-position: 55% 30%" width="720" height="960" loading="lazy"></a>
+              <div class="serv__panel" id="dir-zagar-ceny">
+                <ul>
+              <li><span>Моментальный загар</span><b class="v-nums">уточнить</b></li>
+              <li><span>Солярий</span><b class="v-nums">уточнить</b></li>
+                </ul>
+              </div>
+            </div>
+            <h3>Загар</h3>
+            <a class="v-btn" href="https://wa.me/79372550011?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%B3%D0%B0%D1%80.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%20%D0%B8%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F." target="_blank" rel="noopener" aria-label="Записаться: Загар">Записаться</a>
+            <button class="serv__toggle" type="button" aria-expanded="false" aria-controls="dir-zagar-ceny">Цены</button>
+          </li>
+          <li class="serv__item" id="dir-makiyazh">
+            <div class="serv__media">
+              <a class="dir__pic" href="assets/dir-makiyazh.webp" data-zoom><img src="assets/dir-makiyazh.webp" alt="Кисти, румяна и помада на бордовом шёлке, пример" style="object-position: 65% 60%" width="720" height="960" loading="lazy"></a>
+              <span class="serv__cap">Фото для примера</span>
+              <div class="serv__panel" id="dir-makiyazh-ceny">
+                <ul>
+              <li><span>Макияж и визаж</span><b class="v-nums">уточнить</b></li>
+              <li><span>Перманентный макияж</span><b class="v-nums">уточнить</b></li>
+              <li><span>Депиляция лица</span><b class="v-nums">уточнить</b></li>
+                </ul>
+              </div>
+            </div>
+            <h3>Макияж и лицо</h3>
+            <a class="v-btn" href="https://wa.me/79372550011?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BC%D0%B0%D0%BA%D0%B8%D1%8F%D0%B6.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%20%D0%B8%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F." target="_blank" rel="noopener" aria-label="Записаться: Макияж и лицо">Записаться</a>
+            <button class="serv__toggle" type="button" aria-expanded="false" aria-controls="dir-makiyazh-ceny">Цены</button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- школа мастеров: сразу после услуг -->
+    <section class="v-section v-section--tight serv study" data-v-act="flow" data-v-drift="#f4eeee" id="shkola" aria-label="Школа мастеров">
+      <div class="serv__wrap">
+        <h2 class="works__title serv__title"><span class="sr">Школа мастеров</span><svg viewBox="0 0 760 150" aria-hidden="true" focusable="false"><defs><linearGradient id="zoloto-s" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="760" y2="150" spreadMethod="repeat"><stop offset="0" stop-color="#8a5708"/><stop offset=".14" stop-color="#c8921f"/><stop offset=".24" stop-color="#efc552"/><stop offset=".36" stop-color="#9a6609"/><stop offset=".5" stop-color="#d9a62f"/><stop offset=".57" stop-color="#fbe08a"/><stop offset=".64" stop-color="#c38c18"/><stop offset=".78" stop-color="#855306"/><stop offset=".9" stop-color="#dcab36"/><stop offset="1" stop-color="#8a5708"/><animateTransform class="shine" attributeName="gradientTransform" type="translate" from="0 0" to="760 150" dur="7s" repeatCount="indefinite"/></linearGradient><text id="zoloto-s-t" text-anchor="middle"><tspan x="380" y="108">Школа мастеров</tspan></text></defs><use href="#zoloto-s-t" y="6" fill="#5a2a37" stroke="#5a2a37" stroke-width="8.5"/><use href="#zoloto-s-t" y="2" fill="#e9dcd6" stroke="#e9dcd6" stroke-width="8"/><use href="#zoloto-s-t" fill="#ffffff" stroke="#ffffff" stroke-width="7"/><use href="#zoloto-s-t" fill="url(#zoloto-s)" stroke="url(#zoloto-s)" stroke-width="1.6"/></svg></h2>
+        <div class="study__grid" data-v-in data-v-stagger="90">
+          <figure class="study__fig">
+            <img src="assets/uchoba.webp" alt="Урок маникюра: преподаватель помогает ученице вести кисть" width="1200" height="900" loading="lazy">
+          </figure>
+          <div class="study__copy">
+            <p class="study__lead">Наша студия регулярно обучает специалистов для работы в парикмахерских и салонах красоты.</p>
+            <p class="study__more">Для освоения новых направлений работают курсы повышения квалификации.</p>
+            <p class="study__ask">Позвоните нам и узнайте:</p>
+            <ul class="study__list">
+              <li>каким направлениям сейчас учат</li>
+              <li>когда начало и сколько длятся занятия</li>
+              <li>сколько стоит обучение</li>
+            </ul>
+            <div class="study__call">
+              <a class="v-btn" href="tel:+79372550011">Задайте вопрос</a>
+              <a class="study__tel" href="tel:+79372550011">+7 937 255-00-11</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- отзывы: две ленты, перед трендами -->
+    <section class="works revs" data-v-act="flow" id="otzyvy" aria-label="Отзывы">
+      <h2 class="works__title"><span class="sr">Отзывы</span><svg viewBox="0 0 760 150" aria-hidden="true" focusable="false"><defs><linearGradient id="zoloto-o" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="760" y2="150" spreadMethod="repeat"><stop offset="0" stop-color="#8a5708"/><stop offset=".14" stop-color="#c8921f"/><stop offset=".24" stop-color="#efc552"/><stop offset=".36" stop-color="#9a6609"/><stop offset=".5" stop-color="#d9a62f"/><stop offset=".57" stop-color="#fbe08a"/><stop offset=".64" stop-color="#c38c18"/><stop offset=".78" stop-color="#855306"/><stop offset=".9" stop-color="#dcab36"/><stop offset="1" stop-color="#8a5708"/><animateTransform class="shine" attributeName="gradientTransform" type="translate" from="0 0" to="760 150" dur="7s" repeatCount="indefinite"/></linearGradient><text id="zoloto-o-t" text-anchor="middle"><tspan x="380" y="108">Отзывы</tspan></text></defs><use href="#zoloto-o-t" y="6" fill="#5a2a37" stroke="#5a2a37" stroke-width="8.5"/><use href="#zoloto-o-t" y="2" fill="#e9dcd6" stroke="#e9dcd6" stroke-width="8"/><use href="#zoloto-o-t" fill="#ffffff" stroke="#ffffff" stroke-width="7"/><use href="#zoloto-o-t" fill="url(#zoloto-o)" stroke="url(#zoloto-o)" stroke-width="1.6"/></svg></h2>
+      <p class="revs__sub">О нас пишут</p>
+      <div class="belt belt--rev" data-dir="1" data-speed="0.025"><ul class="belt__track">
+        <li class="rev"><p class="rev__text">Самая лучшая студия в городе, хожу с открытия и каждый раз все процедуры выполнены идеальны. Очень вежливый персонал и уютная студия. И кофейком угостят и пледик предложат и невозможно уйти без уходовой косметики и безумно красивых украшений от Виктории. ❤️</p><p class="rev__meta"><b>Анна К.</b><span>29 мая</span><span class="rev__stars" role="img" aria-label="оценка 5 из 5">★★★★★</span></p></li>
+        <li class="rev"><p class="rev__text">Очень удобное и комфортное место, благоприятная атмосфера, очень гостеприимный персонал, вкусный кофе, обслуживание высший пилотаж! Качество работы на 100 балов. Мой мастер Ксения выше всех похвал.</p><p class="rev__meta"><b>Наталья Н.</b><span>21 февраля</span><span class="rev__stars" role="img" aria-label="оценка 5 из 5">★★★★★</span></p></li>
+        <li class="rev"><p class="rev__text">Решил порадовать жену и отвести её в студию Виктории Крамаренко на процедуры. Не могу оторвать от неё взгляд!😍 Сделали ей ноготочки и уход за волосами. Ходит довольная, вся светится, и я рад что ей понравилось😆 Спасибо!</p><p class="rev__meta"><b>Инкогнито 9734</b><span>23 октября 2025</span><span class="rev__stars" role="img" aria-label="оценка 5 из 5">★★★★★</span></p></li>
+        <li class="rev"><p class="rev__text">Отличное обслуживание, мастера очень профессиональные и качественно выполняют услугу, прекрасная студия!</p><p class="rev__meta"><b>Алина С.</b><span>8 марта</span><span class="rev__stars" role="img" aria-label="оценка 5 из 5">★★★★★</span></p></li>
+        <li class="rev"><p class="rev__text">Однозначно могу рекомендовать этот салон всем своим подружкам. Очень удобно, что в одно посещение можно сделать сразу и маникюр и педикюр. Для девушек с плотным графиком как у меня это просто находка! Качество работ мне тоже очень понравилось. Все аккуратненько, чистенько и красиво🥰</p><p class="rev__meta"><b>Ольга</b><span>25 октября 2025</span><span class="rev__stars" role="img" aria-label="оценка 5 из 5">★★★★★</span></p></li>
+        <li class="rev"><p class="rev__text">Была в студии на маникюре , уже два раза! Все чудесно🩵 Всегда аккуратный и чистый маникюр , хорошие материалы 💎 Все классно 🫡</p><p class="rev__meta"><b>Алина К.</b><span>21 февраля 2025</span><span class="rev__stars" role="img" aria-label="оценка 5 из 5">★★★★★</span></p></li>
+        <li class="rev"><p class="rev__text">Отличная студия! Мастера настоящие профессионалы, проконсультируют по состоянию ногтей. Маникюр и педикюр делают очень качественно. Сервис в 4 руки значительно упрощает жизнь и экономит время. Угостят горячим чаем и можно посмотреть фильм 👌👍</p><p class="rev__meta"><b>Лидия Х.</b><span>3 марта 2024</span><span class="rev__stars" role="img" aria-label="оценка 5 из 5">★★★★★</span></p></li>
+        <li class="rev"><p class="rev__text">Сходила в студию впервые на моментальный загар. Это восторг! Результат от процедуры превзошел все ожидания. Девочки, девушки, женщины 😂 советую Всем!</p><p class="rev__meta"><b>Александра Р.</b><span>10 декабря 2024</span><span class="rev__stars" role="img" aria-label="оценка 5 из 5">★★★★★</span></p></li>
+        <li class="rev"><p class="rev__text">Люблю это место в первую очередь за качество! Все инструменты стерилизованные в индивидуальных упаковках которые вскрывают при тебе,персонал всегда вежлив ,на материалах не экономят!!! Очень рекомендую это место.</p><p class="rev__meta"><b>Кирилл П.</b><span>4 марта 2024</span><span class="rev__stars" role="img" aria-label="оценка 5 из 5">★★★★★</span></p></li>
+      </ul></div>
+      <div class="belt belt--rev" data-dir="-1" data-speed="0.025"><ul class="belt__track">
+        <li class="rev"><p class="rev__text">Хожу на маникюр и педикюр третий год в студию маникюра Виктории Крамаренко, все очень нравится. Вежливые мастера, приятная атмосфера, результат работы всегда радует🫶🏼</p><p class="rev__meta"><b>Наталия Б.</b><span>22 апреля</span><span class="rev__stars" role="img" aria-label="оценка 5 из 5">★★★★★</span></p></li>
+        <li class="rev"><p class="rev__text">Побывала на уходе для волос ! Полный восторг ! Волосы мягкие и шелковистые . После ухода еще сделали укладку . Посмотрела на себя другими глазами ! Девочки в салоне очень приветливые и добрые , напоили вкусным чаем , пока наводили мне красоту ) вернусь еще не раз !</p><p class="rev__meta"><b>Алина A.</b><span>24 ноября 2023</span><span class="rev__stars" role="img" aria-label="оценка 5 из 5">★★★★★</span></p></li>
+        <li class="rev"><p class="rev__text">Место где все прекрасно! Качественный маникюр , приятная атмосфера, заботливый персонал, профессиональные мастера ! Рекомендую на 100% !</p><p class="rev__meta"><b>Елена М</b><span>3 мая 2025</span><span class="rev__stars" role="img" aria-label="оценка 5 из 5">★★★★★</span></p></li>
+        <li class="rev"><p class="rev__text">Посетила студию первый раз. Осталась приятно удивлена персоналом и атмосферой. В студии очень красивый ремонт, что нельзя не заметить , так как это влияет на первое впечатление. Замечательные мастера! Приду еще и буду советовать другим ) класс!</p><p class="rev__meta"><b>Юлия</b><span>12 августа 2025</span><span class="rev__stars" role="img" aria-label="оценка 5 из 5">★★★★★</span></p></li>
+        <li class="rev"><p class="rev__text">Стильная и одновременно уютная студия! Персонал вежлив, заботлив. Делала автозагар , очень комфортно все прошло , а главное, качеством работы осталась довольна! Спасибо , до новых встреч !)</p><p class="rev__meta"><b>Ipvoroninaea</b><span>22 января 2025</span><span class="rev__stars" role="img" aria-label="оценка 5 из 5">★★★★★</span></p></li>
+        <li class="rev"><p class="rev__text">Уже несколько лет посещаю только эту студию. Одни из первых в Саратове из современных студий, кто ввел услугу в4-6-8 рук. Сервис и качество оказываемых услуг на высоте🔥</p><p class="rev__meta"><b>Дарья З.</b><span>30 января 2024</span><span class="rev__stars" role="img" aria-label="оценка 5 из 5">★★★★★</span></p></li>
+        <li class="rev"><p class="rev__text">Отличный салон. Особенно понравился маникюр рук мастера Алёны. Все аккуратно, на высшем уровне. Носила месяц и как новенький. Также сервис на высоте. Пока ждёшь можно посидеть в чудесном подвесном кресле и попить кофе с конфеткой</p><p class="rev__meta"><b>Ксения</b><span>30 мая 2022</span><span class="rev__stars" role="img" aria-label="оценка 5 из 5">★★★★★</span></p></li>
+        <li class="rev"><p class="rev__text">Недавно посетила данный салон. Всё прошло на высшем уровне🔥Прекрасная атмосфера, доброжелательный персонал 😊Отдельное спасибо Анастасии Фоминой за чудесный маникюр и Полине за шикарные брови ❤️❤️❤️</p><p class="rev__meta"><b>Полина Р.</b><span>17 апреля 2023</span><span class="rev__stars" role="img" aria-label="оценка 5 из 5">★★★★★</span></p></li>
+        <li class="rev"><p class="rev__text">Посещаю данную студию уже год , на постоянной основе! Очень нравится место! Профессиональные мастера, все очень клиентоориентированы! Студия постоянно усовершенствуется, вводятся новые услуги и тд. Рекомендую к посещению ‼️</p><p class="rev__meta"><b>Дарья К.</b><span>19 февраля 2024</span><span class="rev__stars" role="img" aria-label="оценка 5 из 5">★★★★★</span></p></li>
+      </ul></div>
+    </section>
+
+    <!-- тренды: идеи дизайна, нарисованные картинки -->
+    <section class="v-section trends serv" data-v-act="flow" data-v-drift="#f4eeee" id="trendy" aria-label="Тренды этой зимы">
+      <div class="v-wrap">
+        <div class="trends__head" data-v-in>
+          <h2 class="works__title serv__title serv__title--long"><span class="sr">Тренды этой зимы</span><svg class="serv__svg serv__svg--wide" viewBox="0 0 1060 150" aria-hidden="true" focusable="false"><defs><linearGradient id="zoloto-t1" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1060" y2="150" spreadMethod="repeat"><stop offset="0" stop-color="#8a5708"/><stop offset=".14" stop-color="#c8921f"/><stop offset=".24" stop-color="#efc552"/><stop offset=".36" stop-color="#9a6609"/><stop offset=".5" stop-color="#d9a62f"/><stop offset=".57" stop-color="#fbe08a"/><stop offset=".64" stop-color="#c38c18"/><stop offset=".78" stop-color="#855306"/><stop offset=".9" stop-color="#dcab36"/><stop offset="1" stop-color="#8a5708"/><animateTransform class="shine" attributeName="gradientTransform" type="translate" from="0 0" to="1060 150" dur="7s" repeatCount="indefinite"/></linearGradient><text id="zoloto-t1-t" text-anchor="middle"><tspan x="530" y="108">Тренды этой зимы</tspan></text></defs><use href="#zoloto-t1-t" y="6" fill="#5a2a37" stroke="#5a2a37" stroke-width="8.5"/><use href="#zoloto-t1-t" y="2" fill="#e9dcd6" stroke="#e9dcd6" stroke-width="8"/><use href="#zoloto-t1-t" fill="#ffffff" stroke="#ffffff" stroke-width="7"/><use href="#zoloto-t1-t" fill="url(#zoloto-t1)" stroke="url(#zoloto-t1)" stroke-width="1.6"/></svg><svg class="serv__svg serv__svg--tall" viewBox="0 0 760 262" aria-hidden="true" focusable="false"><defs><linearGradient id="zoloto-t1m" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="760" y2="262" spreadMethod="repeat"><stop offset="0" stop-color="#8a5708"/><stop offset=".14" stop-color="#c8921f"/><stop offset=".24" stop-color="#efc552"/><stop offset=".36" stop-color="#9a6609"/><stop offset=".5" stop-color="#d9a62f"/><stop offset=".57" stop-color="#fbe08a"/><stop offset=".64" stop-color="#c38c18"/><stop offset=".78" stop-color="#855306"/><stop offset=".9" stop-color="#dcab36"/><stop offset="1" stop-color="#8a5708"/><animateTransform class="shine" attributeName="gradientTransform" type="translate" from="0 0" to="760 262" dur="7s" repeatCount="indefinite"/></linearGradient><text id="zoloto-t1m-t" text-anchor="middle"><tspan x="380" y="108">Тренды</tspan><tspan x="380" y="220">этой зимы</tspan></text></defs><use href="#zoloto-t1m-t" y="6" fill="#5a2a37" stroke="#5a2a37" stroke-width="8.5"/><use href="#zoloto-t1m-t" y="2" fill="#e9dcd6" stroke="#e9dcd6" stroke-width="8"/><use href="#zoloto-t1m-t" fill="#ffffff" stroke="#ffffff" stroke-width="7"/><use href="#zoloto-t1m-t" fill="url(#zoloto-t1m)" stroke="url(#zoloto-t1m)" stroke-width="1.6"/></svg></h2>
+          <p>Идеи дизайна, картинки для примера. Выберите и покажите мастеру.</p>
+        </div>
+        <ul class="trends__list" data-v-in data-v-stagger="60">
+          <li class="trend">
+            <a class="trend__pic" href="assets/trend1.webp" data-zoom><img style="--o: 46% 52%" src="assets/trend1.webp" alt="Тёмные ногти с леопардовым и зебровым принтом, пример дизайна" width="720" height="960" loading="lazy"></a>
+            <h3>Звериный принт</h3>
+            <p>Леопард, зебра, «черепаха»</p>
+            <a class="trend__want" href="https://wa.me/79372550011?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%82%D0%B0%D0%BA%D0%BE%D0%B9%20%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%3A%20%C2%AB%D0%97%D0%B2%D0%B5%D1%80%D0%B8%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%82%C2%BB.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%20%D0%B8%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F." target="_blank" rel="noopener">Хочу такой</a>
+          </li>
+          <li class="trend">
+            <a class="trend__pic" href="assets/trend2.webp" data-zoom><img style="--o: 50% 48%" src="assets/trend2.webp" alt="Нюдовые ногти с объёмными золотыми волнами, пример дизайна" width="720" height="960" loading="lazy"></a>
+            <h3>Жидкое золото</h3>
+            <p>Объёмные золотые волны</p>
+            <a class="trend__want" href="https://wa.me/79372550011?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%82%D0%B0%D0%BA%D0%BE%D0%B9%20%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%3A%20%C2%AB%D0%96%D0%B8%D0%B4%D0%BA%D0%BE%D0%B5%20%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D0%BE%C2%BB.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%20%D0%B8%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F." target="_blank" rel="noopener">Хочу такой</a>
+          </li>
+          <li class="trend">
+            <a class="trend__pic" href="assets/trend3.webp" data-zoom><img style="--o: 48% 42%" src="assets/trend3.webp" alt="Тёмно-синие ногти с зеркальным бликом, пример дизайна" width="720" height="960" loading="lazy"></a>
+            <h3>Синий хром</h3>
+            <p>Зеркальный блик и звёзды</p>
+            <a class="trend__want" href="https://wa.me/79372550011?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%82%D0%B0%D0%BA%D0%BE%D0%B9%20%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%3A%20%C2%AB%D0%A1%D0%B8%D0%BD%D0%B8%D0%B9%20%D1%85%D1%80%D0%BE%D0%BC%C2%BB.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%20%D0%B8%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F." target="_blank" rel="noopener">Хочу такой</a>
+          </li>
+          <li class="trend">
+            <a class="trend__pic" href="assets/trend4.webp" data-zoom><img style="--o: 42% 74%" src="assets/trend4.webp" alt="Матовые розовые ногти с белой волной и золотой полоской, пример дизайна" width="720" height="960" loading="lazy"></a>
+            <h3>Нежные волны</h3>
+            <p>Белый узор и золотая нить</p>
+            <a class="trend__want" href="https://wa.me/79372550011?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%82%D0%B0%D0%BA%D0%BE%D0%B9%20%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%3A%20%C2%AB%D0%9D%D0%B5%D0%B6%D0%BD%D1%8B%D0%B5%20%D0%B2%D0%BE%D0%BB%D0%BD%D1%8B%C2%BB.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%20%D0%B8%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F." target="_blank" rel="noopener">Хочу такой</a>
+          </li>
+          <li class="trend">
+            <a class="trend__pic" href="assets/trend5.webp" data-zoom><img style="--o: 54% 48%" src="assets/trend5.webp" alt="Ногти с разным дизайном на каждом пальце, пример дизайна" width="720" height="960" loading="lazy"></a>
+            <h3>Разные ногти</h3>
+            <p>Свой дизайн на каждом</p>
+            <a class="trend__want" href="https://wa.me/79372550011?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%82%D0%B0%D0%BA%D0%BE%D0%B9%20%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%3A%20%C2%AB%D0%A0%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5%20%D0%BD%D0%BE%D0%B3%D1%82%D0%B8%C2%BB.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%20%D0%B8%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F." target="_blank" rel="noopener">Хочу такой</a>
+          </li>
+        </ul>
+        <p class="trends__swipe">Листайте вбок</p>
+      </div>
+    </section>
+
+        <!-- 3 · студия -->
+    <section class="v-section v-section--tight serv study visit" data-v-act="flow" data-v-drift="#f4eeee" id="studiya" aria-label="Как нас найти">
+      <div class="serv__wrap">
+        <h2 class="works__title serv__title"><span class="sr">Как нас найти</span><svg viewBox="0 0 760 150" aria-hidden="true" focusable="false"><defs><linearGradient id="zoloto-n" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="760" y2="150" spreadMethod="repeat"><stop offset="0" stop-color="#8a5708"/><stop offset=".14" stop-color="#c8921f"/><stop offset=".24" stop-color="#efc552"/><stop offset=".36" stop-color="#9a6609"/><stop offset=".5" stop-color="#d9a62f"/><stop offset=".57" stop-color="#fbe08a"/><stop offset=".64" stop-color="#c38c18"/><stop offset=".78" stop-color="#855306"/><stop offset=".9" stop-color="#dcab36"/><stop offset="1" stop-color="#8a5708"/><animateTransform class="shine" attributeName="gradientTransform" type="translate" from="0 0" to="760 150" dur="7s" repeatCount="indefinite"/></linearGradient><text id="zoloto-n-t" text-anchor="middle"><tspan x="380" y="108">Как нас найти</tspan></text></defs><use href="#zoloto-n-t" y="6" fill="#5a2a37" stroke="#5a2a37" stroke-width="8.5"/><use href="#zoloto-n-t" y="2" fill="#e9dcd6" stroke="#e9dcd6" stroke-width="8"/><use href="#zoloto-n-t" fill="#ffffff" stroke="#ffffff" stroke-width="7"/><use href="#zoloto-n-t" fill="url(#zoloto-n)" stroke="url(#zoloto-n)" stroke-width="1.6"/></svg></h2>
+        <div class="study__grid" data-v-in data-v-stagger="90">
+          <figure class="study__fig">
+            <img src="assets/vhod.webp" alt="Вход в студию: белая дверь с перечнем услуг, красные шторы и зимний декор" width="750" height="562" loading="lazy">
+          </figure>
+          <div class="study__copy">
+            <p class="study__lead">Ждём вас на Валовой, 2/10</p>
+            <p class="study__more">Нашу белую дверь с надписью @viki_kramarenko вы узнаете сразу.</p>
+            <p class="study__more">Мы открыты каждый день с 9:00 до 21:00. Заходите за красотой!</p>
+            <div class="study__call">
+              <a class="v-btn" href="https://yandex.ru/maps/org/studio_by_victoria_kramarenko/213881541779/" target="_blank" rel="noopener">Открыть на карте</a>
+              <a class="visit__book" href="https://wa.me/79372550011?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F." target="_blank" rel="noopener">Записаться</a>
+              <a class="study__tel" href="tel:+79372550011">+7 937 255-00-11</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- 6 · ЗАПИСЬ: финал держит реплику, футер внутри сцены -->
+    <section class="serv final" data-v-act="flow" id="zapis" aria-label="Записаться">
+      <div class="final__body" data-v-in data-v-stagger="80">
+        <h2 class="works__title serv__title"><span class="sr">Записаться</span><svg viewBox="0 0 760 150" aria-hidden="true" focusable="false"><defs><linearGradient id="zoloto-z" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="760" y2="150" spreadMethod="repeat"><stop offset="0" stop-color="#8a5708"/><stop offset=".14" stop-color="#c8921f"/><stop offset=".24" stop-color="#efc552"/><stop offset=".36" stop-color="#9a6609"/><stop offset=".5" stop-color="#d9a62f"/><stop offset=".57" stop-color="#fbe08a"/><stop offset=".64" stop-color="#c38c18"/><stop offset=".78" stop-color="#855306"/><stop offset=".9" stop-color="#dcab36"/><stop offset="1" stop-color="#8a5708"/><animateTransform class="shine" attributeName="gradientTransform" type="translate" from="0 0" to="760 150" dur="7s" repeatCount="indefinite"/></linearGradient><text id="zoloto-z-t" text-anchor="middle"><tspan x="380" y="108">Записаться</tspan></text></defs><use href="#zoloto-z-t" y="6" fill="#5a2a37" stroke="#5a2a37" stroke-width="8.5"/><use href="#zoloto-z-t" y="2" fill="#e9dcd6" stroke="#e9dcd6" stroke-width="8"/><use href="#zoloto-z-t" fill="#ffffff" stroke="#ffffff" stroke-width="7"/><use href="#zoloto-z-t" fill="url(#zoloto-z)" stroke="url(#zoloto-z)" stroke-width="1.6"/></svg></h2>
+        <p class="final__lead">Напишите или позвоните, и мы подберём удобное время.</p>
+        <a class="final__tel" href="tel:+79372550011">+7 937 255-00-11</a>
+        <div class="final__btns">
+          <a class="final__main" href="https://wa.me/79372550011?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F." target="_blank" rel="noopener">Записаться в WhatsApp</a>
+          <a class="final__ghost" href="tel:+79372550011">Позвонить</a>
+        </div>
+        <p class="final__ways"><a href="https://t.me/+79372550011" target="_blank" rel="noopener">Telegram</a><a href="https://max.ru/79372550011" target="_blank" rel="noopener">MAX</a><a href="https://vk.ru/id236699566" target="_blank" rel="noopener">ВКонтакте</a></p>
+        <p class="final__cosy">У нас есть детская комната, парковка и Wi-Fi. Можно оплатить картой и прийти с маленькой собакой.</p>
+        <p class="final__addr">Валовая, 2/10, ежедневно с 9:00 до 21:00. <a href="https://yandex.ru/maps/org/studio_by_victoria_kramarenko/213881541779/" target="_blank" rel="noopener">Открыть на карте</a></p>
+      </div>
+      <footer class="final__foot">
+        <span>Студия Виктории Крамаренко: салон красоты и обучение мастеров</span>
+        <span>Сайт сделан студией «Мастер»</span>
+      </footer>
+    </section>
+
+  </main>
+
+  <dialog class="zoom" id="zoom" aria-label="Фото работы крупно">
+    <button class="zoom__close" type="button" aria-label="Закрыть">×</button>
+    <img id="zoom-img" alt="" width="900" height="1200">
+  </dialog>
+</div>
+
+<script src="vibe.js"></script>
+<script>
+  (function () {
+    Vibe.mount(document.querySelector('.v-page'));
+    var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var closedAt = 0;
+
+    // Ленты работ едут сами и навстречу друг другу. Под мышью только притормаживают,
+    // замирают лишь под пальцем и при переходе с клавиатуры.
+    Array.prototype.forEach.call(document.querySelectorAll('.belt'), function (belt, n) {
+      var track = belt.querySelector('.belt__track');
+      Array.prototype.slice.call(track.children).forEach(function (li) {
+        var c = li.cloneNode(true); c.setAttribute('aria-hidden', 'true'); var l = c.querySelector('a'); if (l) l.tabIndex = -1; track.appendChild(c);
+      });
+      if (calm) return;
+      var dir = +belt.getAttribute('data-dir'), pos = null, last = 0, hold = false, slow = false, seen = false, timer = 0;
+      function half() { return (track.scrollWidth + parseFloat(getComputedStyle(track).columnGap || 0)) / 2; }
+      function stop() { hold = true; clearTimeout(timer); }
+      function go(ms) { clearTimeout(timer); timer = setTimeout(function () { hold = false; pos = null; }, ms); }
+      belt.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') slow = true; });
+      belt.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') slow = false; });
+      belt.addEventListener('touchstart', stop, { passive: true });
+      belt.addEventListener('touchend', function () { go(1200); });
+      belt.addEventListener('touchcancel', function () { go(1200); });
+      belt.addEventListener('focusin', function (e) { if (e.target.matches(':focus-visible') && !dlgClosed()) stop(); });
+      belt.addEventListener('focusout', function () { go(200); });
+      function dlgClosed() { return Date.now() - closedAt < 400; }
+      function tick(t) {
+        var dt = Math.min(t - last, 50); last = t;
+        if (!hold) {
+          var w = half();
+          if (pos === null) pos = belt.scrollLeft || (dir < 0 ? w : n * 60);
+          var v = +belt.getAttribute('data-speed') || 0.04;
+          pos = ((pos + dir * dt * v * (slow ? 0.3 : 1)) % w + w) % w;
+          belt.scrollLeft = pos;
+        }
+        if (seen) requestAnimationFrame(tick);
+      }
+      new IntersectionObserver(function (es) { var was = seen; seen = es[0].isIntersecting; if (seen && !was) { last = performance.now(); requestAnimationFrame(tick); } }).observe(belt);
+    });
+
+    // «Цены» открываются поверх фото, чтобы экран не разъезжался.
+    Array.prototype.forEach.call(document.querySelectorAll('.serv__toggle'), function (b) {
+      b.addEventListener('click', function () {
+        var open = b.getAttribute('aria-expanded') !== 'true';
+        b.setAttribute('aria-expanded', open); b.textContent = open ? 'Скрыть цены' : 'Цены';
+        b.closest('.serv__item').classList.toggle('is-open', open);
+      });
+    });
+
+    // Тап или клик по фото – крупно в нативном dialog. Без JS ссылка открывает файл.
+    var dlg = document.getElementById('zoom'), big = document.getElementById('zoom-img');
+    if (dlg && typeof dlg.showModal === 'function') {
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('[data-zoom], [data-big]');
+        if (!a) return;
+        e.preventDefault();
+        var img = a.querySelector('img');
+        big.src = a.getAttribute('href'); big.alt = img ? img.alt : '';
+        dlg.showModal();
+      });
+      dlg.addEventListener('click', function () { dlg.close(); });
+      dlg.addEventListener('close', function () { closedAt = Date.now(); big.removeAttribute('src'); if (document.activeElement && document.activeElement.closest('.belt')) document.activeElement.blur(); });
+    }
+  })();
+</script>
+<script>
+  // золотой блик не крутим, если человек просил меньше движения
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelectorAll(".shine").forEach(function (a) { a.remove(); });
+  // защита от копирования: только отпугивает
+  ['contextmenu', 'dragstart', 'copy', 'cut', 'selectstart'].forEach(function (t) { document.addEventListener(t, function (e) { e.preventDefault(); }); });
+  document.addEventListener('keydown', function (e) { if ((e.ctrlKey || e.metaKey) && /^(c|x|s|u|a)$/i.test(e.key)) e.preventDefault(); });
+</script>
+</body>
+</html>
