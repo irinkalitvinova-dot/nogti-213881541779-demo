@@ -766,7 +766,7 @@
             <a class="trend__want" href="https://wa.me/79372550011?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%82%D0%B0%D0%BA%D0%BE%D0%B9%20%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%3A%20%C2%AB%D0%97%D0%B2%D0%B5%D1%80%D0%B8%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%82%C2%BB.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%20%D0%B8%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F." target="_blank" rel="noopener">Хочу такой</a>
           </li>
           <li class="trend">
-            <a class="trend__pic" href="assets/trend2.webp" data-zoom><img style="--o: 50% 48%" src="assets/trend2.webp" alt="Нюдовые ногти с объёмными золотыми волнами, пример дизайна" width="720" height="960" loading="lazy"></a>
+            <a class="trend__pic" href="assets/trend2.webp" data-zoom><img style="--o: 50% 18%; transform: scale(1.28)" src="assets/trend2.webp" alt="Нюдовые ногти с объёмными золотыми волнами, пример дизайна" width="720" height="960" loading="lazy"></a>
             <h3>Жидкое золото</h3>
             <p>Объёмные золотые волны</p>
             <a class="trend__want" href="https://wa.me/79372550011?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%82%D0%B0%D0%BA%D0%BE%D0%B9%20%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%3A%20%C2%AB%D0%96%D0%B8%D0%B4%D0%BA%D0%BE%D0%B5%20%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D0%BE%C2%BB.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%20%D0%B8%20%D1%81%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%BE%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D1%8F." target="_blank" rel="noopener">Хочу такой</a>
@@ -917,6 +917,17 @@
   // защита от копирования: только отпугивает
   ['contextmenu', 'dragstart', 'copy', 'cut', 'selectstart'].forEach(function (t) { document.addEventListener(t, function (e) { e.preventDefault(); }); });
   document.addEventListener('keydown', function (e) { if ((e.ctrlKey || e.metaKey) && /^(c|x|s|u|a)$/i.test(e.key)) e.preventDefault(); });
+</script>
+<script>
+  // плавная прокрутка по меню и внутренним кнопкам
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = a.getAttribute('href').slice(1), t = id && id !== 'top' ? document.getElementById(id) : null;
+    if (id && id !== 'top' && !t) return;
+    e.preventDefault();
+    if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); else window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
 </script>
 </body>
 </html>
